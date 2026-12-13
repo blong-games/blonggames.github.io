@@ -12,19 +12,23 @@
 .pf-clear:hover { color: #fff; background: #2a2035; }
 .pf-result-count { flex-shrink: 0; color: var(--muted); font: .8rem var(--mono); padding-bottom: 16px; }
 .pf-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
-.pf-card { min-width: 0; display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #110e19; }
+.pf-attribution { margin-top: 38px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; line-height: 1.6; }
+.pf-card { position: relative; min-width: 0; display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #110e19; }
+.pf-card:is(:hover, :focus-within) { border-color: var(--accent); }
 .pf-card-image { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #1c1428; }
 .pf-image-fallback { display: grid; place-items: center; color: var(--muted); font-size: .8rem; text-align: center; background: radial-gradient(ellipse at center, #271a39, #130f1d); }
 .pf-card-body { flex: 1; display: flex; flex-direction: column; padding: 19px 20px 18px; }
 .pf-card-studio { color: var(--muted); font-size: .75rem; line-height: 1.4; margin-bottom: 7px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pf-card h2 { font-size: 1.15rem; line-height: 1.35; font-weight: 600; letter-spacing: -.025em; overflow-wrap: anywhere; margin: 0 0 23px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-.pf-card-bottom { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; }
-.pf-status { display: inline-flex; align-items: center; gap: 7px; padding: 6px 9px; border: 1px solid #3b5148; border-radius: 5px; background: #14241e; color: #b4dcc5; font-size: .7rem; line-height: 1.3; }
+.pf-card-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; }
+.pf-playtesting, .pf-status { display: inline-flex; align-items: center; gap: 6px; padding: 6px 8px; border: 1px solid #483564; border-radius: 6px; background: #251a39; color: #d9c6ff; font-size: .72rem; line-height: 1.35; }
+.pf-playtesting svg { color: var(--accent); flex-shrink: 0; }
 .pf-status::before { content: ''; width: 4px; height: 4px; flex: 0 0 4px; border-radius: 50%; background: currentColor; }
 .pf-status--active { color: #b6ead5; background: #142c25; border-color: #2a5b4c; }
 .pf-status--completed { color: #d4d3ed; background: #202030; border-color: #48475c; }
 .pf-open { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 8px 10px; border: 1px solid #55416b; border-radius: 6px; color: #decef5; background: #21162e; font-size: .75rem; white-space: nowrap; }
-.pf-open:hover { border-color: var(--accent); color: #fff; background: #30203f; }
+.pf-open::after { content: ''; position: absolute; inset: 0; }
+.pf-open:is(:hover, :focus-visible) { border-color: var(--accent); color: #fff; background: #30203f; }
 .pf-open > span { color: var(--accent); }
 .pf-empty { display: grid; place-items: center; min-height: 220px; padding: 32px; border: 1px dashed #46384f; border-radius: 12px; background: #100d18; text-align: center; }
 .pf-empty p { color: var(--muted); line-height: 1.65; }
@@ -34,8 +38,8 @@
 .pf-detail-heading { margin-bottom: 32px; }
 .pf-detail-studio { color: var(--muted); font-size: .9rem; margin-bottom: 10px; }
 .pf-detail-heading h1 { max-width: 25ch; font-size: clamp(2rem, 5.5vw, 4rem); line-height: 1.1; font-weight: 600; letter-spacing: -.05em; overflow-wrap: anywhere; }
-.pf-participation { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 22px; }
-.pf-participation > span:first-child { color: var(--muted); font: .75rem var(--mono); }
+.pf-participation { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.pf-detail-heading .pf-participation { margin-top: 22px; }
 .pf-lead { max-width: 82ch; margin-top: 23px; color: #c5bfd2; font-size: 1rem; line-height: 1.8; white-space: pre-line; }
 .pf-gallery { margin-bottom: 38px; }
 .pf-gallery-image { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 560px; object-fit: contain; border: 1px solid var(--line); border-radius: 12px; background: #07060b; }

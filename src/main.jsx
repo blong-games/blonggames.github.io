@@ -1,9 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import logo from './assets/blong-logo-dark.png'
 import symbol from './assets/blong-isotipo.svg'
-import gamesCardArt from './assets/games-card-art.svg'
-import testingCardArt from './assets/testing-card-art.svg'
+import CosmicLogo from './CosmicLogo.jsx'
 import PlaytestPortfolio from './PlaytestPortfolio.jsx'
 import playtests from './data/playtests.js'
 import { content } from './content.js'
@@ -26,17 +24,70 @@ function currentView() {
   return hash === 'games' || hash === 'testing' || hash.startsWith('testing/') ? hash : 'home'
 }
 
-function OrbitField({ paused }) {
+function Home({ t, headingRef, paused, onPause }) {
+  const [engaged, setEngaged] = useState(false)
+  const [entering, setEntering] = useState('')
+  const links = [
+    ['games', t.gamesCardKicker, t.games, t.gamesCardDescription],
+    ['testing', t.testingCardKicker, t.testing, t.testingCardDescription],
+  ]
+
+  useEffect(() => {
+    if (!entering) return
+    const timer = window.setTimeout(() => { window.location.hash = entering }, 430)
+    const cancel = () => setEntering('')
+    window.addEventListener('hashchange', cancel)
+    return () => {
+      window.clearTimeout(timer)
+      window.removeEventListener('hashchange', cancel)
+    }
+  }, [entering])
+
+  function enter(event) {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
+    if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    event.preventDefault()
+    if (!entering) setEntering(event.currentTarget.hash)
+  }
+
+  const highlight = {
+    onPointerEnter: event => { if (event.pointerType === 'mouse') setEngaged(true) },
+    onPointerLeave: () => setEngaged(false),
+    onFocus: event => setEngaged(event.target.matches(':focus-visible')),
+    onBlur: () => setEngaged(false),
+  }
+
   return (
-    <div className="orbit-field" aria-hidden="true">
-      <svg className={paused ? 'orbits paused' : 'orbits'} viewBox="0 0 920 440" fill="none">
-        <g transform="rotate(-16 460 220)">
-          <ellipse cx="460" cy="220" rx="410" ry="91" />
-          <ellipse cx="460" cy="220" rx="365" ry="67" />
-          <ellipse cx="460" cy="220" rx="310" ry="48" strokeDasharray="2 9" />
-        </g>
-        <circle className="satellite" r="3.5" />
-      </svg>
+    <div className="home-view" data-paused={paused} data-engaged={engaged} data-entering={!!entering}>
+      <div className="home-content">
+        <h1 className="home-logo" ref={headingRef} tabIndex={-1}
+          onPointerEnter={highlight.onPointerEnter} onPointerLeave={highlight.onPointerLeave}>
+          <CosmicLogo engaged={engaged || !!entering} entering={!!entering} paused={paused} />
+        </h1>
+        <div className="home-tiles">
+          {links.map(([id, kicker, title, description]) => (
+            <a className="app-tile" href={`#${id}`} key={id} data-selected={entering === `#${id}`}
+              {...highlight} onClick={enter}>
+              <span className="tile-kicker">{kicker}</span>
+              <span className="tile-art" aria-hidden="true" />
+              <span className="tile-copy">
+                <span className="tile-title">{title}</span>
+                <span className="tile-description">{description}</span>
+              </span>
+              <span className="tile-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M4 12h16m-7-7 7 7-7 7" />
+                </svg>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+      <div className="shell motion-controls">
+        <button type="button" className="motion" onClick={onPause}>
+          {paused ? t.play : t.pause}
+        </button>
+      </div>
     </div>
   )
 }
@@ -95,43 +146,7 @@ function App() {
       </header>
       <main id="main-content" className="app-main" tabIndex={-1}>
         {view === 'home' ? (
-          <div className="home-view">
-            <OrbitField paused={paused} />
-            <div className="home-content">
-              <h1 className="home-logo" ref={headingRef} tabIndex={-1}>
-                <img src={logo} alt="Blong Games" width="1800" height="554" />
-              </h1>
-              <div className="home-tiles">
-                <a className="app-tile" href="#games">
-                  <img className="tile-art" src={gamesCardArt} alt="" width="1200" height="800" decoding="async" />
-                  <span className="tile-top">
-                    <span className="tile-kicker">{t.gamesCardKicker}</span>
-                    <span className="tile-arrow" aria-hidden="true">↗</span>
-                  </span>
-                  <span className="tile-copy">
-                    <span className="tile-title">{t.games}</span>
-                    <span className="tile-description">{t.gamesCardDescription}</span>
-                  </span>
-                </a>
-                <a className="app-tile app-tile-testing" href="#testing">
-                  <img className="tile-art" src={testingCardArt} alt="" width="1200" height="800" decoding="async" />
-                  <span className="tile-top">
-                    <span className="tile-kicker">{t.testingCardKicker}</span>
-                    <span className="tile-arrow" aria-hidden="true">↗</span>
-                  </span>
-                  <span className="tile-copy">
-                    <span className="tile-title">{t.testing}</span>
-                    <span className="tile-description">{t.testingCardDescription}</span>
-                  </span>
-                </a>
-              </div>
-            </div>
-            <div className="shell motion-controls">
-              <button type="button" className="motion" onClick={() => setPaused(!paused)}>
-                {paused ? t.play : t.pause}
-              </button>
-            </div>
-          </div>
+          <Home t={t} headingRef={headingRef} paused={paused} onPause={() => setPaused(!paused)} />
         ) : (
           <div className="shell detail-view">
             {!view.startsWith('testing/') && <a className="back-link" href="#home"><span aria-hidden="true">←</span>{t.back}</a>}

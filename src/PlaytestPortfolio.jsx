@@ -5,8 +5,9 @@ import './portfolio.css'
 
 const labels = {
   en: {
-    statuses: { accepted: 'Accepted', active: 'Testing in progress', completed: 'Completed' },
-    participation: 'My participation',
+    playtesting: 'Playtesting',
+    attribution: 'I accessed these playtests through Player.gg.',
+    statuses: { active: 'In progress', completed: 'Completed' },
     view: 'View details',
     viewGame: (title) => `View details for ${title}`,
     back: 'Back to testing',
@@ -42,11 +43,12 @@ const labels = {
     openVideo: 'Open video',
     officialLinks: 'Official links',
     website: 'Official website',
-    source: 'View on player.gg',
+    source: 'View on Player.gg',
   },
   es: {
-    statuses: { accepted: 'Aceptado', active: 'Testing en curso', completed: 'Finalizado' },
-    participation: 'Mi participación',
+    playtesting: 'Playtesting',
+    attribution: 'Accedí a estos playtests a través de Player.gg.',
+    statuses: { active: 'En curso', completed: 'Finalizado' },
     view: 'Ver ficha',
     viewGame: (title) => `Ver ficha de ${title}`,
     back: 'Volver a testing',
@@ -82,7 +84,7 @@ const labels = {
     openVideo: 'Abrir video',
     officialLinks: 'Enlaces oficiales',
     website: 'Sitio oficial',
-    source: 'Ver en player.gg',
+    source: 'Ver en Player.gg',
   },
 }
 
@@ -134,9 +136,20 @@ function PortfolioImage({ src, alt = '', className = '', unavailable, ...props }
   return <img className={className} src={src} alt={alt} onError={() => setFailed(true)} decoding="async" {...props} />
 }
 
-function Status({ value, text }) {
-  const label = text.statuses[value]
-  return label ? <span className={`pf-status pf-status--${value}`}>{label}</span> : null
+function Participation({ value, text }) {
+  const status = text.statuses[value]
+  return (
+    <div className="pf-participation">
+      <span className="pf-playtesting">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+          <path d="M8 6h8c3 0 4 2 5 7l.6 3c.5 3-2.2 4-4 2L15 15.5H9L6.4 18c-1.8 2-4.5 1-4-2l.6-3c1-5 2-7 5-7Z" />
+          <path d="M6 11h4m-2-2v4m7-3h.1m2 2h.1" />
+        </svg>
+        {text.playtesting}
+      </span>
+      {status && <span className={`pf-status pf-status--${value}`}>{status}</span>}
+    </div>
+  )
 }
 
 function PlaytestCard({ playtest, text, linkRef }) {
@@ -148,7 +161,7 @@ function PlaytestCard({ playtest, text, linkRef }) {
         {playtest.studio && <p className="pf-card-studio">{playtest.studio}</p>}
         <h2 id={`pf-card-${playtest.id}`}>{playtest.title}</h2>
         <div className="pf-card-bottom">
-          <Status value={playtest.participationStatus} text={text} />
+          <Participation value={playtest.participationStatus} text={text} />
           <a ref={linkRef} className="pf-open" href={`#testing/${encodeURIComponent(playtest.id)}`} aria-label={text.viewGame(playtest.title)}>
             {text.view}<span aria-hidden="true">↗</span>
           </a>
@@ -261,7 +274,7 @@ function PlaytestDetail({ playtest, language, text, headingRef }) {
       <header className="pf-detail-heading">
         {playtest.studio && <p className="pf-detail-studio">{playtest.studio}</p>}
         <h1 id="pf-detail-title" ref={headingRef} tabIndex={-1}>{playtest.title}</h1>
-        <div className="pf-participation"><span>{text.participation}</span><Status value={playtest.participationStatus} text={text} /></div>
+        <Participation value={playtest.participationStatus} text={text} />
         {summary && <p className="pf-lead">{summary}</p>}
       </header>
       <Gallery key={playtest.id} playtest={playtest} language={language} text={text} />
@@ -356,6 +369,7 @@ export default function PlaytestPortfolio({ playtests = defaultPlaytests, langua
           }} />)}
         </div>
       ) : <div className="pf-empty"><p>{text.noResults}</p></div>}
+      <footer className="pf-attribution">{text.attribution}</footer>
     </div>
   )
 }

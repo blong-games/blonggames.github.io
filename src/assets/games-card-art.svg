@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientTransform="translate(786 278) rotate(149) scale(788 636)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#382056"/>
+      <stop offset=".47" stop-color="#1B112C"/>
+      <stop offset="1" stop-color="#100C19"/>
+    </radialGradient>
+    <linearGradient id="orbit" x1="304" y1="494" x2="995" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55319C"/>
+      <stop offset=".42" stop-color="#A46BFF"/>
+      <stop offset="1" stop-color="#6740C0"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="483" y1="128" x2="830" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#422568"/>
+      <stop offset=".53" stop-color="#241638"/>
+      <stop offset="1" stop-color="#120E1D"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="494" y1="170" x2="837" y2="491" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F1FF"/>
+      <stop offset=".38" stop-color="#BBA5E6"/>
+      <stop offset="1" stop-color="#6A4D9B"/>
+    </linearGradient>
+    <filter id="glow" x="0" y="0" width="1200" height="800" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="23"/>
+    </filter>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#BBA3E7" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#dots)"/>
+  <path d="M-80 598C183 498 403 537 668 628C891 704 1101 706 1286 589" stroke="#A875F0" stroke-opacity=".13" stroke-width="2"/>
+  <path d="M-102 646C161 546 407 591 670 677C872 742 1095 760 1284 648" stroke="#A875F0" stroke-opacity=".08" stroke-width="2"/>
+  <circle cx="666" cy="331" r="221" fill="#7B3DE6" opacity=".18" filter="url(#glow)"/>
+  <circle cx="666" cy="331" r="192" fill="url(#disc)" stroke="#795AA5" stroke-width="2"/>
+  <circle cx="666" cy="331" r="170" stroke="url(#rim)" stroke-width="18"/>
+  <circle cx="666" cy="331" r="139" stroke="#BB9EEA" stroke-opacity=".23" stroke-width="2" stroke-dasharray="2 13"/>
+  <path d="M487 391c62 70 157 100 244 58" stroke="#F5F1FF" stroke-width="18" stroke-linecap="round" opacity=".92"/>
+  <path d="M556 199c94-72 223-37 277 65" stroke="#F5F1FF" stroke-width="18" stroke-linecap="round" opacity=".92"/>
+  <ellipse cx="666" cy="331" rx="369" ry="91" transform="rotate(-23 666 331)" stroke="#AB7DFA" stroke-opacity=".36" stroke-width="2"/>
+  <path d="M325 457c88 14 271-20 418-78 153-61 266-135 271-188" stroke="url(#orbit)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M319 456c-5-4-7-10-5-17 8-28 60-60 132-92" stroke="#C7A9FF" stroke-opacity=".58" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1008" cy="190" r="5" fill="#E9DAFF"/>
+  <circle cx="1008" cy="190" r="20" stroke="#B587FF" stroke-opacity=".38"/>
+  <path d="M382 224h34m-17-17v34M934 497h22m-11-11v22" stroke="#B794F0" stroke-opacity=".66" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="295" cy="290" r="3" fill="#B794F0"/>
+  <circle cx="940" cy="105" r="2" fill="#B794F0"/>
+</svg>
+

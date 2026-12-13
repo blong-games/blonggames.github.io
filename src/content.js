@@ -6,6 +6,10 @@ export const content = {
     language: 'Language',
     games: 'Games',
     testing: 'Testing',
+    gamesCardKicker: '01 / STUDIO',
+    gamesCardDescription: 'Original games by Blong Games',
+    testingCardKicker: '02 / SERVICES',
+    testingCardDescription: 'Playtests and game testing',
     development: 'In development',
     testingIntro: 'Playtests I take part in.',
     back: 'Back to home',
@@ -19,6 +23,10 @@ export const content = {
     language: 'Idioma',
     games: 'Juegos',
     testing: 'Testing',
+    gamesCardKicker: '01 / ESTUDIO',
+    gamesCardDescription: 'Videojuegos propios de Blong Games',
+    testingCardKicker: '02 / SERVICIOS',
+    testingCardDescription: 'Playtests y testing de videojuegos',
     development: 'En desarrollo',
     testingIntro: 'Playtests en los que participo.',
     back: 'Volver al inicio',
@@ -26,3 +34,4 @@ export const content = {
     play: 'Activar animación',
   },
 }
+

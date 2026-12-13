@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import logo from './assets/blong-logo-dark.png'
 import symbol from './assets/blong-isotipo.svg'
+import gamesCardArt from './assets/games-card-art.svg'
+import testingCardArt from './assets/testing-card-art.svg'
 import PlaytestPortfolio from './PlaytestPortfolio.jsx'
 import playtests from './data/playtests.js'
 import { content } from './content.js'
@@ -36,27 +38,6 @@ function OrbitField({ paused }) {
         <circle className="satellite" r="3.5" />
       </svg>
     </div>
-  )
-}
-
-function TileIcon({ testing = false }) {
-  return (
-    <svg className="tile-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-      {testing ? (
-        <>
-          <rect x="11" y="8" width="26" height="33" rx="5" />
-          <rect x="18" y="5" width="12" height="7" rx="2" />
-          <path d="m18 26 4 4 9-10" strokeLinecap="round" strokeLinejoin="round" />
-        </>
-      ) : (
-        <>
-          <path d="M15 15h18c5 0 7 5 9 16 1 5-3 7-6 4l-5-5H17l-5 5c-3 3-7 1-6-4 2-11 4-16 9-16Z" strokeLinejoin="round" />
-          <path d="M14 22h8m-4-4v8" strokeLinecap="round" />
-          <circle cx="31" cy="21" r="1" fill="currentColor" />
-          <circle cx="35" cy="25" r="1" fill="currentColor" />
-        </>
-      )}
-    </svg>
   )
 }
 
@@ -122,14 +103,26 @@ function App() {
               </h1>
               <div className="home-tiles">
                 <a className="app-tile" href="#games">
-                  <TileIcon />
-                  <span className="tile-arrow" aria-hidden="true">↗</span>
-                  <span className="tile-title">{t.games}</span>
+                  <img className="tile-art" src={gamesCardArt} alt="" width="1200" height="800" decoding="async" />
+                  <span className="tile-top">
+                    <span className="tile-kicker">{t.gamesCardKicker}</span>
+                    <span className="tile-arrow" aria-hidden="true">↗</span>
+                  </span>
+                  <span className="tile-copy">
+                    <span className="tile-title">{t.games}</span>
+                    <span className="tile-description">{t.gamesCardDescription}</span>
+                  </span>
                 </a>
                 <a className="app-tile app-tile-testing" href="#testing">
-                  <TileIcon testing />
-                  <span className="tile-arrow" aria-hidden="true">↗</span>
-                  <span className="tile-title">{t.testing}</span>
+                  <img className="tile-art" src={testingCardArt} alt="" width="1200" height="800" decoding="async" />
+                  <span className="tile-top">
+                    <span className="tile-kicker">{t.testingCardKicker}</span>
+                    <span className="tile-arrow" aria-hidden="true">↗</span>
+                  </span>
+                  <span className="tile-copy">
+                    <span className="tile-title">{t.testing}</span>
+                    <span className="tile-description">{t.testingCardDescription}</span>
+                  </span>
                 </a>
               </div>
             </div>
@@ -164,3 +157,4 @@ function App() {
 }
 
 createRoot(document.getElementById('root')).render(<App />)
+

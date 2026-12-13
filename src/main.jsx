@@ -1,115 +1,165 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import logo from './assets/blong-logo-dark.png'
 import symbol from './assets/blong-isotipo.svg'
+import PlaytestPortfolio from './PlaytestPortfolio.jsx'
+import playtests from './data/playtests.js'
+import { content } from './content.js'
 import './styles.css'
 
-const sections = ['Home', 'Games', 'About', 'Contact']
-const contactEmail = import.meta.env.VITE_CONTACT_EMAIL?.trim()
+const acceptedPlaytests = playtests.filter(({ participationStatus }) =>
+  ['accepted', 'active', 'completed'].includes(participationStatus),
+)
+
+function initialLanguage() {
+  try {
+    const saved = localStorage.getItem('blong-language')
+    if (saved === 'en' || saved === 'es') return saved
+  } catch { /* The switch also works without browser storage. */ }
+  return navigator.language?.toLowerCase().startsWith('es') ? 'es' : 'en'
+}
+
+function currentView() {
+  const hash = window.location.hash.slice(1)
+  return hash === 'games' || hash === 'testing' || hash.startsWith('testing/') ? hash : 'home'
+}
+
+function OrbitField({ paused }) {
+  return (
+    <div className="orbit-field" aria-hidden="true">
+      <svg className={paused ? 'orbits paused' : 'orbits'} viewBox="0 0 920 440" fill="none">
+        <g transform="rotate(-16 460 220)">
+          <ellipse cx="460" cy="220" rx="410" ry="91" />
+          <ellipse cx="460" cy="220" rx="365" ry="67" />
+          <ellipse cx="460" cy="220" rx="310" ry="48" strokeDasharray="2 9" />
+        </g>
+        <circle className="satellite" r="3.5" />
+      </svg>
+    </div>
+  )
+}
+
+function TileIcon({ testing = false }) {
+  return (
+    <svg className="tile-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+      {testing ? (
+        <>
+          <rect x="11" y="8" width="26" height="33" rx="5" />
+          <rect x="18" y="5" width="12" height="7" rx="2" />
+          <path d="m18 26 4 4 9-10" strokeLinecap="round" strokeLinejoin="round" />
+        </>
+      ) : (
+        <>
+          <path d="M15 15h18c5 0 7 5 9 16 1 5-3 7-6 4l-5-5H17l-5 5c-3 3-7 1-6-4 2-11 4-16 9-16Z" strokeLinejoin="round" />
+          <path d="M14 22h8m-4-4v8" strokeLinecap="round" />
+          <circle cx="31" cy="21" r="1" fill="currentColor" />
+          <circle cx="35" cy="25" r="1" fill="currentColor" />
+        </>
+      )}
+    </svg>
+  )
+}
 
 function App() {
   const [paused, setPaused] = useState(false)
+  const [language, setLanguage] = useState(initialLanguage)
+  const [view, setView] = useState(currentView)
+  const headingRef = useRef(null)
+  const previousView = useRef(view)
+  const t = content[language]
+
+  useEffect(() => {
+    const updateView = () => setView(currentView())
+    window.addEventListener('hashchange', updateView)
+    return () => window.removeEventListener('hashchange', updateView)
+  }, [])
+
+  useEffect(() => {
+    document.documentElement.lang = language
+    const selectedPlaytest = acceptedPlaytests.find(({ id }) => view === `testing/${encodeURIComponent(id)}`)
+    const viewTitle = selectedPlaytest?.title ?? (view.startsWith('testing') ? t.testing : t.games)
+    document.title = view === 'home' ? 'Blong Games' : `${viewTitle} · Blong Games`
+    document.querySelector('meta[name="description"]')?.setAttribute('content', t.description)
+    try { localStorage.setItem('blong-language', language) } catch { /* Storage is optional. */ }
+  }, [language, t, view])
+
+  useEffect(() => {
+    if (previousView.current === view) return
+    const fromPortfolio = previousView.current.startsWith('testing')
+    previousView.current = view
+    if (fromPortfolio && view.startsWith('testing')) return
+    window.scrollTo(0, 0)
+    headingRef.current?.focus({ preventScroll: true })
+  }, [view])
 
   return (
-    <>
-      <a className="skip" href="#home">Skip to content</a>
+    <div className="app">
+      <a className="skip" href="#main-content" onClick={(event) => {
+        event.preventDefault()
+        document.getElementById('main-content')?.focus()
+      }}>{t.skip}</a>
       <header className="site-header">
         <div className="shell header-inner">
-          <a className="brand" href="#home">
+          <a className="brand" href="#home" aria-label={`Blong Games · ${t.home}`}>
             <img src={symbol} alt="" width="31" height="31" />
             <span>BLONG GAMES</span>
           </a>
-          <nav aria-label="Main navigation">
-            {sections.map((section) => (
-              <a key={section} href={'#' + section.toLowerCase()}>{section}</a>
+          <div className="language-switch" role="group" aria-label={t.language}>
+            {[['en', 'English'], ['es', 'Español']].map(([code, name]) => (
+              <button key={code} type="button" lang={code} aria-label={name}
+                aria-pressed={language === code} onClick={() => setLanguage(code)}>{code.toUpperCase()}</button>
             ))}
-          </nav>
+          </div>
         </div>
       </header>
-
-      <main>
-        <section id="home" className="hero" aria-labelledby="studio-name" tabIndex={-1}>
-          <div className="orbit-field" aria-hidden="true">
-            <svg className={paused ? 'orbits paused' : 'orbits'} viewBox="0 0 920 440" fill="none">
-              <g transform="rotate(-16 460 220)">
-                <ellipse cx="460" cy="220" rx="410" ry="91" />
-                <ellipse cx="460" cy="220" rx="365" ry="67" />
-                <ellipse cx="460" cy="220" rx="310" ry="48" strokeDasharray="2 9" />
-              </g>
-              <circle className="satellite" r="3.5" />
-            </svg>
-          </div>
-          <div className="hero-content">
-            <h1 id="studio-name"><img src={logo} alt="Blong Games" width="1800" height="554" /></h1>
-            <p className="tagline">Independent Game Studio</p>
-            <a className="button" href="#games">Explore our games <span aria-hidden="true">↓</span></a>
-          </div>
-          <div className="shell hero-caption">
-            <span><i className="status-dot" /> First game in development</span>
-            <button type="button" className="motion" onClick={() => setPaused(!paused)}>
-              {paused ? 'Play motion' : 'Pause motion'}
-            </button>
-          </div>
-        </section>
-
-        <div className="shell">
-          <section id="games" className="section" aria-labelledby="games-title">
-            <div className="eyebrow"><span>01</span> / GAMES</div>
-            <h2 id="games-title">Games</h2>
-            <article className="project">
-              <div className="project-copy">
-                <p className="badge"><i className="status-dot" /> In development</p>
-                <h3>Our first game</h3>
-                <p>Blong Games is developing its debut title. The game is still taking shape, and we’ll share more as development progresses.</p>
+      <main id="main-content" className="app-main" tabIndex={-1}>
+        {view === 'home' ? (
+          <div className="home-view">
+            <OrbitField paused={paused} />
+            <div className="home-content">
+              <h1 className="home-logo" ref={headingRef} tabIndex={-1}>
+                <img src={logo} alt="Blong Games" width="1800" height="554" />
+              </h1>
+              <div className="home-tiles">
+                <a className="app-tile" href="#games">
+                  <TileIcon />
+                  <span className="tile-arrow" aria-hidden="true">↗</span>
+                  <span className="tile-title">{t.games}</span>
+                </a>
+                <a className="app-tile app-tile-testing" href="#testing">
+                  <TileIcon testing />
+                  <span className="tile-arrow" aria-hidden="true">↗</span>
+                  <span className="tile-title">{t.testing}</span>
+                </a>
               </div>
-              <div className="project-art" aria-hidden="true">
-                <svg viewBox="0 0 320 210" fill="none">
-                  <g transform="rotate(-24 160 105)">
-                    <ellipse cx="160" cy="105" rx="122" ry="32" />
-                    <ellipse cx="160" cy="105" rx="98" ry="22" strokeDasharray="2 6" />
-                  </g>
-                  <circle cx="160" cy="105" r="52" />
-                  <circle cx="160" cy="105" r="71" strokeDasharray="1 7" />
-                  <path d="M150 105h20m-10-10v20" />
-                  <circle className="marker" cx="266" cy="53" r="4" />
-                </svg>
-              </div>
-            </article>
-          </section>
-
-          <section id="about" className="section split" aria-labelledby="about-title">
-            <div>
-              <div className="eyebrow"><span>02</span> / ABOUT</div>
-              <h2 id="about-title">About the studio</h2>
-              <p>Blong Games is an independent studio founded and run by Federico Ahumada. Federico leads development and works with external collaborators.</p>
             </div>
-            <aside className="founder">
-              <span className="eyebrow">FOUNDER</span>
-              <h3>Federico Ahumada</h3>
-              <p>Independent game developer</p>
-            </aside>
-          </section>
-
-          <section id="contact" className="section contact" aria-labelledby="contact-title">
-            <div className="eyebrow"><span>03</span> / CONTACT</div>
-            <h2 id="contact-title">Contact</h2>
-            {contactEmail ? (
-              <>
-                <p>For studio inquiries or collaborations, get in touch by email.</p>
-                <a className="button" href={'mailto:' + contactEmail}>Email the studio <span aria-hidden="true">↗</span></a>
-              </>
-            ) : <p>Studio contact details will be available here.</p>}
-          </section>
-        </div>
+            <div className="shell motion-controls">
+              <button type="button" className="motion" onClick={() => setPaused(!paused)}>
+                {paused ? t.play : t.pause}
+              </button>
+            </div>
+          </div>
+        ) : (
+          <div className="shell detail-view">
+            {!view.startsWith('testing/') && <a className="back-link" href="#home"><span aria-hidden="true">←</span>{t.back}</a>}
+            {view === 'games' ? (
+              <div className="development-view">
+                <span className="development-mark" aria-hidden="true"><i /></span>
+                <h1 ref={headingRef} tabIndex={-1}>{t.development}</h1>
+              </div>
+            ) : (
+              <div className="testing-view">
+                {!view.startsWith('testing/') && <div className="view-heading">
+                  <h1 ref={headingRef} tabIndex={-1}>{t.testing}</h1>
+                  <p>{t.testingIntro}</p>
+                </div>}
+                <PlaytestPortfolio language={language} playtests={acceptedPlaytests} />
+              </div>
+            )}
+          </div>
+        )}
       </main>
-
-      <footer>
-        <div className="shell footer-inner">
-          <span>© {new Date().getFullYear()} Blong Games</span>
-          <a href="#home">Back to top ↑</a>
-        </div>
-      </footer>
-    </>
+    </div>
   )
 }
 

@@ -1,0 +1,28 @@
+export const content = {
+  en: {
+    description: 'Blong Games: games and playtesting.',
+    skip: 'Skip to content',
+    home: 'Home',
+    language: 'Language',
+    games: 'Games',
+    testing: 'Testing',
+    development: 'In development',
+    testingIntro: 'Playtests I take part in.',
+    back: 'Back to home',
+    pause: 'Pause motion',
+    play: 'Play motion',
+  },
+  es: {
+    description: 'Blong Games: juegos y playtests.',
+    skip: 'Ir al contenido',
+    home: 'Inicio',
+    language: 'Idioma',
+    games: 'Juegos',
+    testing: 'Testing',
+    development: 'En desarrollo',
+    testingIntro: 'Playtests en los que participo.',
+    back: 'Volver al inicio',
+    pause: 'Pausar animación',
+    play: 'Activar animación',
+  },
+}

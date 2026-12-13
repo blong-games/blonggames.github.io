@@ -2,6 +2,9 @@ name: Publish to GitHub Pages
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pages.yml']
 
 permissions:
   contents: read
@@ -14,6 +17,7 @@ concurrency:
 
 jobs:
   publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.before == '3f56e7ca394dae419c3e38b2c4366fc9b328e6e8'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

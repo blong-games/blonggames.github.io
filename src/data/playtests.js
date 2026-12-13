@@ -15,61 +15,23 @@ const playtests = [
       "Indie",
       "Strategy"
     ],
-    "tags": [
-      "Investigation",
-      "Social Deduction",
-      "Detective",
-      "Horror",
-      "Mystery",
-      "Action",
-      "Adventure",
-      "Strategy",
-      "Noir",
-      "PvP",
-      "Crime",
-      "Psychological",
-      "Historical",
-      "First-Person",
-      "Third Person",
-      "Stealth",
-      "Combat",
-      "Demons",
-      "Multiplayer",
-      "Singleplayer"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "PvP",
         "Online PvP",
-        "Co-op",
         "Online Co-op",
         "Full controller support",
-        "Playable without Timed Input",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Stereo Sound",
-        "Surround Sound",
-        "Family Sharing"
+        "Surround Sound"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "PvP",
         "PvP en línea",
-        "Cooperativo",
         "Cooperativo en línea",
         "Compatibilidad completa con mandos",
-        "Jugable sin entradas cronometradas",
-        "Compatibilidad con DualShock",
-        "Compatibilidad con DualSense",
-        "Sonido estéreo",
-        "Sonido envolvente",
-        "Préstamo familiar"
+        "Sonido envolvente"
       ]
     },
     "releaseDate": {
@@ -302,68 +264,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=0e2GlRsb1TI",
-        "title": "4 Penny Coffins trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3274710",
-        "title": "Release Trailer / Gameplay Trailer / Announcement Trailer",
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3274710/02d72225090323f41336c2f64aac245762d41171/capsule_616x353.jpg?t=1795104641",
-    "links": [
-      {
-        "label": "Join creator program",
-        "url": "https://creators.gg/programs/1746-4-penny-coffins"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/3274710"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/otherocean"
-      },
-      {
-        "label": "Reddit",
-        "url": "https://www.reddit.com/r/4PennyCoffins"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/c/OtherOceanInteractiveOO"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/4_penny_coffins"
-      },
-      {
-        "label": "Facebook",
-        "url": "https://www.facebook.com/OtherOceanInteractive"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/4PennyCoffins"
-      },
-      {
-        "label": "Bluesky",
-        "url": "https://bsky.app/profile/4-penny-coffins.bsky.social"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://4pennycoffins.com/"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/4-penny-coffins"
-      }
-    ],
     "summary": {
       "en": "Investigate supernatural murders through evidence gathering and social deduction. Play solo or cooperatively, or join a larger group where one participant secretly controls the killer.",
       "es": "Investigá asesinatos sobrenaturales reuniendo pruebas y descubriendo engaños. Jugá en solitario, en cooperativo o en un grupo donde alguien controla al asesino en secreto."
@@ -371,6 +272,11 @@ const playtests = [
     "about": {
       "en": "Magistrate cases support up to five investigators and reward correct convictions with upgrades. Ripper matches pit six to eight players against a hidden murderer, with separate hunting, investigation and verdict phases. Clues, suspect behavior and misinformation drive the decisions.",
       "es": "Los casos de Magistrate admiten hasta cinco investigadores y otorgan mejoras por condenas correctas. En Ripper, entre seis y ocho jugadores buscan a un asesino oculto durante fases de cacería, investigación y veredicto. Las pistas, los sospechosos y los engaños guían cada decisión."
+    },
+    "steamUrl": "https://store.steampowered.com/app/3274710",
+    "websiteUrl": "https://4pennycoffins.com/",
+    "trailer": {
+      "youtubeId": "0e2GlRsb1TI"
     }
   },
   {
@@ -383,46 +289,23 @@ const playtests = [
     "genres": [
       "Action"
     ],
-    "tags": [
-      "Action",
-      "Roguelike",
-      "Shooter",
-      "Third-Person Shooter",
-      "Action Roguelike",
-      "Roguelite",
-      "Aliens",
-      "Atmospheric",
-      "Dystopian",
-      "Post-apocalyptic",
-      "Sci-fi",
-      "PvE",
-      "Team-Based",
-      "Co-op",
-      "Tutorial",
-      "Multiplayer",
-      "Online Co-Op"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Multi-player",
-        "Co-op",
         "Online Co-op",
         "Cross-Platform Multiplayer",
         "Full controller support",
-        "DualSense Controller Support",
-        "Family Sharing"
+        "DualSense Controller Support"
       ],
       "es": [
         "Multijugador",
-        "Cooperativo",
         "Cooperativo en línea",
         "Multijugador entre plataformas",
         "Compatibilidad completa con mandos",
-        "Compatibilidad con DualSense",
-        "Préstamo familiar"
+        "Compatibilidad con DualSense"
       ]
     },
     "images": [
@@ -511,53 +394,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=hoXXNPgqYkw",
-        "title": "4:LOOP trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=6-5ieEtmgTc",
-        "title": "4:LOOP trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3355360",
-        "title": "Announce Trailer (EN-US)",
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3355360/529d8d804b7301dd423eb8105af75d2d7e36893e/capsule_616x353.jpg?t=1795138855",
-    "links": [
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/3355360"
-      },
-      {
-        "label": "PlayStation",
-        "url": "https://store.playstation.com/en-us/concept/10013098"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/4loop"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/play4loop"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://www.badrobotgames.com/4loop"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/4-loop"
-      }
-    ],
     "summary": {
       "en": "A four-person tactical shooter about surviving an alien invasion. Repeated attempts, changing missions and coordinated equipment choices encourage teams to adapt after every defeat.",
       "es": "Un shooter táctico para cuatro personas contra una invasión alienígena. Las misiones cambiantes, los intentos sucesivos y la coordinación del equipo invitan a aprender de cada derrota."
@@ -569,6 +406,12 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: To be announced",
       "es": "Previsto: Por anunciar"
+    },
+    "steamUrl": "https://store.steampowered.com/app/3355360",
+    "websiteUrl": "https://www.badrobotgames.com/4loop",
+    "production": "AAA",
+    "trailer": {
+      "youtubeId": "6-5ieEtmgTc"
     }
   },
   {
@@ -581,28 +424,6 @@ const playtests = [
     "genres": [
       "Adventure",
       "Indie"
-    ],
-    "tags": [
-      "Atmospheric",
-      "Story Rich",
-      "3D Platformer",
-      "Cinematic",
-      "Adventure",
-      "Action-Adventure",
-      "Platformer",
-      "Exploration",
-      "3D",
-      "Colorful",
-      "Comic Book",
-      "Hand-drawn",
-      "Stylized",
-      "Fantasy",
-      "Third Person",
-      "Top-Down",
-      "Dark Fantasy",
-      "Dark Humor",
-      "LGBTQ+",
-      "Mythology"
     ],
     "platforms": [
       "Windows"
@@ -728,106 +549,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=WzSTdhvbABc",
-        "title": "Abelina trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=0xNoDMOlQYo",
-        "title": "Abelina trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=ULfnnBn9bKE",
-        "title": "Abelina trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3682900",
-        "title": "Abelina — Announcement Trailer / Abelina — Demo Trailer",
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3682900/extras/c4c059aba2445469648bc5f0d87a5495.webm?t=1797125569",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3682900/extras/5f092c8463eb6a21a0545b3da9cc5890.webm?t=1797125569",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3682900/extras/5abed2c03c203027a1e84db4083699c6.webm?t=1797125569",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3682900/extras/6d97d4ff7edd2122415ab8aae759c948.webm?t=1797125569",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://assets-game.firstlook.gg/2290/10b22a58-a314-4fb1-8226-7b90a3129191.jpg",
-    "links": [
-      {
-        "label": "Join the Discord",
-        "url": "https://discord.gg/xE9eTQNJT4"
-      },
-      {
-        "label": "Steam · 3727610",
-        "url": "https://store.steampowered.com/app/3727610"
-      },
-      {
-        "label": "Request creator key",
-        "url": "https://creators.gg/programs/2290-abelina"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/3682900"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/sp9npbnKat"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/@AbelinaTheGame"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/glabe_raskew"
-      },
-      {
-        "label": "Bluesky",
-        "url": "https://bsky.app/profile/abelinagame.bsky.social"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://indieformer.com/abelina"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/abelina"
-      }
-    ],
     "summary": {
       "en": "A combat-free exploration adventure following Vasily through an unfamiliar afterlife. Handcrafted landscapes, platforming routes and unusual companions reveal a story about life, loss and belonging.",
       "es": "Una aventura de exploración sin combate que sigue a Vasily en el más allá. Escenarios artesanales, plataformas y compañeros extraños revelan una historia sobre la vida y la pérdida."
@@ -839,6 +561,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: Q1 2027",
       "es": "Previsto: Primer trimestre de 2027"
+    },
+    "steamUrl": "https://store.steampowered.com/app/3682900",
+    "websiteUrl": "https://indieformer.com/abelina",
+    "trailer": {
+      "youtubeId": "0xNoDMOlQYo"
     }
   },
   {
@@ -852,28 +579,6 @@ const playtests = [
       "Indie",
       "Strategy"
     ],
-    "tags": [
-      "Turn-Based Tactics",
-      "Strategy",
-      "Card Battler",
-      "Tactical RPG",
-      "Wargame",
-      "PvE",
-      "PvP",
-      "Strategy RPG",
-      "Turn-Based Strategy",
-      "Grand Strategy",
-      "3D",
-      "Choices Matter",
-      "Deckbuilding",
-      "Controller",
-      "Story Rich",
-      "Turn-Based Combat",
-      "Card Game",
-      "Steampunk",
-      "Dark Fantasy",
-      "Hex Grid"
-    ],
     "platforms": [
       "Windows",
       "Linux"
@@ -881,43 +586,17 @@ const playtests = [
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "PvP",
         "Online PvP",
         "LAN PvP",
         "Cross-Platform Multiplayer",
-        "Steam Achievements",
-        "Camera Comfort",
-        "Custom Volume Controls",
-        "Adjustable Difficulty",
-        "Mouse Only Option",
-        "Playable without Timed Input",
-        "Touch Only Option",
-        "Partial Controller Support",
-        "Steam Cloud",
-        "Stats",
-        "HDR available",
-        "Family Sharing"
+        "Adjustable Difficulty"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "PvP",
         "PvP en línea",
         "PvP en red local",
         "Multijugador entre plataformas",
-        "Logros de Steam",
-        "Ajustes de comodidad de cámara",
-        "Controles de volumen independientes",
-        "Dificultad ajustable",
-        "Opción de uso solo con mouse",
-        "Jugable sin entradas cronometradas",
-        "Opción de uso solo táctil",
-        "Compatibilidad parcial con mandos",
-        "Steam Cloud",
-        "Estadísticas",
-        "HDR disponible",
-        "Préstamo familiar"
+        "Dificultad ajustable"
       ]
     },
     "images": [
@@ -1048,80 +727,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=SvaE9NGdnCE",
-        "title": "Arcflame Frontiers trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4062380",
-        "title": "Announce Trailer / Teaser trailer / Alpha Gameplay",
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062380/extras/52b5d5c44cae356a7ef0d3d4a09f5368.webm?t=1786388281",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062380/extras/17af1f22009dffb65937d1f35cb594c1.webm?t=1786388281",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062380/extras/a61b2be54cb10fc9ee8e8a133bd9ec2a.webm?t=1786388281",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062380/extras/0379f0c6752ca4ccbda765956a7f7092.webm?t=1786388281",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://assets-game.firstlook.gg/1672/7248c529-30be-46fe-b0ac-f48f3a810701.png",
-    "links": [
-      {
-        "label": "Join creator program",
-        "url": "https://creators.gg/programs/1672-arcflamefrontiers"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/4062380"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/caYZzpq3Ru"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/@CodenameRed_NL"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://www.arcflame.gg/"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/arcflame-frontiers"
-      }
-    ],
     "summary": {
       "en": "A turn-based arcanepunk wargame with three distinct factions. Deploy units without a mana economy and decide battles through positioning, timing and coordinated attacks.",
       "es": "Un juego de guerra táctica por turnos con estética arcanepunk y tres facciones. Desplegá unidades sin economía de maná y combiná posicionamiento, tiempos y ataques coordinados."
@@ -1133,6 +739,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: To be announced",
       "es": "Previsto: Por anunciar"
+    },
+    "steamUrl": "https://store.steampowered.com/app/4062380",
+    "websiteUrl": "https://www.arcflame.gg/",
+    "trailer": {
+      "youtubeId": "SvaE9NGdnCE"
     }
   },
   {
@@ -1148,28 +759,6 @@ const playtests = [
       "Casual",
       "Indie"
     ],
-    "tags": [
-      "Action Roguelike",
-      "Side Scroller",
-      "Hero Shooter",
-      "Shoot 'Em Up",
-      "Bullet Hell",
-      "PvE",
-      "Competitive",
-      "Shooter",
-      "Arcade",
-      "Action-Adventure",
-      "2D",
-      "Cute",
-      "Bullet Time",
-      "Linear",
-      "Story Rich",
-      "Action",
-      "Casual",
-      "Pixel Graphics",
-      "Stylized",
-      "Cats"
-    ],
     "platforms": [
       "Windows",
       "macOS"
@@ -1177,41 +766,17 @@ const playtests = [
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "Co-op",
         "Shared/Split Screen Co-op",
-        "Shared/Split Screen",
-        "Steam Achievements",
         "Full controller support",
-        "Custom Volume Controls",
         "Adjustable Difficulty",
-        "Gamepad Recommended",
-        "Keyboard Only Option",
-        "Playable without Timed Input",
-        "Stereo Sound",
-        "Steam Cloud",
-        "Remote Play on TV",
-        "Remote Play Together",
-        "Family Sharing"
+        "Remote Play Together"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "Cooperativo",
         "Cooperativo en pantalla compartida o dividida",
-        "Pantalla compartida o dividida",
-        "Logros de Steam",
         "Compatibilidad completa con mandos",
-        "Controles de volumen independientes",
         "Dificultad ajustable",
-        "Mando recomendado",
-        "Opción de uso solo con teclado",
-        "Jugable sin entradas cronometradas",
-        "Sonido estéreo",
-        "Steam Cloud",
-        "Remote Play en TV",
-        "Remote Play Together",
-        "Préstamo familiar"
+        "Remote Play Together"
       ]
     },
     "releaseDate": {
@@ -1297,77 +862,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=wrt_8KgcuGo",
-        "title": "Astro Burn trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=1CaOvLwzzfk",
-        "title": "Astro Burn trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3810660",
-        "title": "Official Release Trailer",
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810660/594f3b2d9cfcc1301e7c4bd526728921497e2efe/capsule_616x353.jpg?t=1796040317",
-    "links": [
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/3810660"
-      },
-      {
-        "label": "Steam · 4048530",
-        "url": "https://store.steampowered.com/app/4048530"
-      },
-      {
-        "label": "Epic Games",
-        "url": "https://store.epicgames.com/p/astro-burn-fdb205"
-      },
-      {
-        "label": "GOG",
-        "url": "https://www.gog.com/en/game/astro_burn"
-      },
-      {
-        "label": "App Store",
-        "url": "https://apps.apple.com/app/id6812672267"
-      },
-      {
-        "label": "Twitch",
-        "url": "https://www.twitch.tv/directory/category/astro-burn"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/@BeyondThe_Pixels"
-      },
-      {
-        "label": "Facebook",
-        "url": "https://www.facebook.com/gaming/BeyondThePixelss"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/HaZ_Dulull"
-      },
-      {
-        "label": "Bluesky",
-        "url": "https://bsky.app/profile/beyond-the-pixels.bsky.social"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://www.astroburngame.com/"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/astro-burn"
-      }
-    ],
     "summary": {
       "en": "A colorful bullet-hell shooter starring a space cat and a robot companion. Dodge dense attacks, combine power-ups and confront unusual enemies on a journey home.",
       "es": "Un colorido shooter bullet hell protagonizado por una gata espacial y su compañero robot. Esquivá ataques, combiná potenciadores y enfrentá enemigos extravagantes en el regreso a casa."
@@ -1375,6 +870,11 @@ const playtests = [
     "about": {
       "en": "The action centers on fast movement, increasingly powerful attacks and hazardous boss encounters. Snack and Catnip upgrades shape the combat. The listed modes include solo play and local cooperative play, with adjustable difficulty and controller support.",
       "es": "La acción combina desplazamientos rápidos, ataques cada vez más fuertes y jefes rodeados de peligros. Las mejoras de snacks y Catnip modifican el combate. Los modos publicados incluyen juego individual y cooperativo local, dificultad ajustable y compatibilidad con mandos."
+    },
+    "steamUrl": "https://store.steampowered.com/app/3810660",
+    "websiteUrl": "https://www.astroburngame.com/",
+    "trailer": {
+      "youtubeId": "1CaOvLwzzfk"
     }
   },
   {
@@ -1387,15 +887,6 @@ const playtests = [
     "genres": [
       "Indie"
     ],
-    "tags": [
-      "Indie",
-      "Puzzle",
-      "Casual",
-      "Singleplayer",
-      "Building",
-      "Hidden Object",
-      "Stylized"
-    ],
     "platforms": [
       "Windows"
     ],
@@ -1405,16 +896,14 @@ const playtests = [
         "Custom Volume Controls",
         "Mouse Only Option",
         "Playable without Timed Input",
-        "Touch Only Option",
-        "Family Sharing"
+        "Touch Only Option"
       ],
       "es": [
         "Un jugador",
         "Controles de volumen independientes",
         "Opción de uso solo con mouse",
         "Jugable sin entradas cronometradas",
-        "Opción de uso solo táctil",
-        "Préstamo familiar"
+        "Opción de uso solo táctil"
       ]
     },
     "images": [
@@ -1454,28 +943,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://store.steampowered.com/app/4711150",
-        "title": "Gameplay / introductions",
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4711150/997c1fbd5fd77828328cc6db89651468ae82b842/capsule_616x353.jpg?t=1791617157",
-    "links": [
-      {
-        "label": "Join Our Discord",
-        "url": "https://discord.gg/257gqYeAA"
-      },
-      {
-        "label": "Steam · 4905700",
-        "url": "https://store.steampowered.com/app/4905700"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/4711150"
-      }
-    ],
     "summary": {
       "en": "An observational puzzle game set inside ordinary-looking rooms. Find the strange details and hidden connections that reveal a route through a maze of everyday spaces.",
       "es": "Un juego de observación y acertijos situado en habitaciones aparentemente normales. Encontrá detalles extraños y conexiones ocultas para avanzar por un laberinto de espacios cotidianos."
@@ -1487,6 +955,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: January 6, 2028",
       "es": "Previsto: 6 de enero de 2028"
+    },
+    "steamUrl": "https://store.steampowered.com/app/4711150",
+    "trailer": {
+      "hls": "https://video.akamai.steamstatic.com/store_trailers/4711150/2014882872/d6c2b4b1fdd6c420aa6c137d431701f88a569e13/1791616539/hls_264_master.m3u8?t=1791617155",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257455432/c8e52c5c052c93c42d90e9e54c5b36deab54da03/movie_600x337.jpg?t=1791617155"
     }
   },
   {
@@ -1499,28 +972,6 @@ const playtests = [
     "genres": [
       "Action"
     ],
-    "tags": [
-      "Online Co-Op",
-      "Action",
-      "Hack and Slash",
-      "Action Roguelike",
-      "Co-op",
-      "PvE",
-      "Procedural Generation",
-      "3D",
-      "Mythology",
-      "Third Person",
-      "Atmospheric",
-      "Crafting",
-      "Cult",
-      "Dark",
-      "Combat",
-      "Isometric",
-      "Roguelike",
-      "Roguelite",
-      "Dwarves",
-      "Vikings"
-    ],
     "platforms": [
       "Windows",
       "Linux"
@@ -1528,33 +979,17 @@ const playtests = [
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "Co-op",
         "Online Co-op",
         "Cross-Platform Multiplayer",
-        "Steam Achievements",
         "Full controller support",
-        "Custom Volume Controls",
-        "Adjustable Difficulty",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Steam Cloud",
-        "Family Sharing"
+        "Adjustable Difficulty"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "Cooperativo",
         "Cooperativo en línea",
         "Multijugador entre plataformas",
-        "Logros de Steam",
         "Compatibilidad completa con mandos",
-        "Controles de volumen independientes",
-        "Dificultad ajustable",
-        "Compatibilidad con DualShock",
-        "Compatibilidad con DualSense",
-        "Steam Cloud",
-        "Préstamo familiar"
+        "Dificultad ajustable"
       ]
     },
     "images": [
@@ -1657,93 +1092,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=QCSpbl0ogCU",
-        "title": "Chosen by Odin trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/1120230",
-        "title": "Announcement",
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120230/extras/3ead1dd74b17b74b56da4e6c4c36f660.webm?t=1794400273",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120230/extras/604a80e0b1792d3464129c7cea902ec0.webm?t=1794400273",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120230/extras/4073ed127068f80305a7ee7c8c47ff53.webm?t=1794400273",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120230/extras/fa45223e37d7440616d14f2d4696236f.webm?t=1794400273",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120230/extras/0f1cd3da62c3ef2b47b537f3e2875fc8.webm?t=1794400273",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1120230/5070cf81a7ddc88a4ff294a340055d1b1fcc213c/capsule_616x353.jpg?t=1794400273",
-    "links": [
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/1120230"
-      },
-      {
-        "label": "Xbox",
-        "url": "https://www.xbox.com/en-us/games/store/-/9PB6FHZ8JSJC"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.com/invite/BQSmzuPgSJ"
-      },
-      {
-        "label": "Reddit",
-        "url": "https://www.reddit.com/r/ChosenByOdin"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/@TheChosenByOdin"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/chosenbyodingame"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/TheChosenByOdin"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/chosen-by-odin"
-      }
-    ],
     "summary": {
       "en": "A Norse action roguelite for one to three players. Take on cultists, build divine abilities with shared dice rolls and escape dangerous realms with collected resources.",
       "es": "Un roguelite de acción nórdica para uno a tres jugadores. Combatí cultistas, construí habilidades divinas mediante dados compartidos y escapá de cada reino con los recursos reunidos."
@@ -1755,6 +1104,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: To be announced",
       "es": "Previsto: Por anunciar"
+    },
+    "steamUrl": "https://store.steampowered.com/app/1120230",
+    "websiteUrl": "https://chosenbyodin.com/",
+    "trailer": {
+      "youtubeId": "QCSpbl0ogCU"
     }
   },
   {
@@ -1769,28 +1123,6 @@ const playtests = [
       "Indie",
       "Simulation"
     ],
-    "tags": [
-      "Incremental",
-      "Cozy",
-      "Simulation",
-      "Lore-Rich",
-      "Automation",
-      "Building",
-      "Casual",
-      "Exploration",
-      "Crafting",
-      "Management",
-      "Dark Fantasy",
-      "Mining",
-      "Nature",
-      "Base Building",
-      "Strategy",
-      "Isometric",
-      "Controller",
-      "Relaxing",
-      "Atmospheric",
-      "3D"
-    ],
     "platforms": [
       "Windows",
       "macOS",
@@ -1800,32 +1132,16 @@ const playtests = [
       "en": [
         "Single-player",
         "Full controller support",
-        "Camera Comfort",
         "Color Alternatives",
-        "Custom Volume Controls",
-        "Keyboard Only Option",
-        "Playable without Timed Input",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
         "Save Anytime",
-        "Stereo Sound",
-        "Steam Cloud",
-        "Family Sharing"
+        "Steam Cloud"
       ],
       "es": [
         "Un jugador",
         "Compatibilidad completa con mandos",
-        "Ajustes de comodidad de cámara",
         "Opciones alternativas de color",
-        "Controles de volumen independientes",
-        "Opción de uso solo con teclado",
-        "Jugable sin entradas cronometradas",
-        "Compatibilidad con DualShock",
-        "Compatibilidad con DualSense",
         "Guardado en cualquier momento",
-        "Sonido estéreo",
-        "Steam Cloud",
-        "Préstamo familiar"
+        "Steam Cloud"
       ]
     },
     "images": [
@@ -2138,86 +1454,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=ig_2kgw8uG4",
-        "title": "ClickCrafter trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=BcJNsmtbMYs",
-        "title": "ClickCrafter trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4734720",
-        "title": "Demo Trailer (music by Purrplecat)",
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734720/extras/62f0ff2d039945a3718408be946544dc.webm?t=1795179676",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734720/extras/8542170a9f5d8cfa7e9535380a2e3a55.webm?t=1795179676",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734720/extras/c13a01ce129c480fd9566c784f35a4b3.webm?t=1795179676",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734720/extras/770d730681601991df1cd2d155027604.webm?t=1795179676",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734720/extras/77f8715b87af13b311a4137ba444a25e.webm?t=1795179676",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4734720/bc8143bc7fda6a914ef6fb86f332548863582bad/capsule_616x353.jpg?t=1795179676",
-    "links": [
-      {
-        "label": "Steam · 5298790",
-        "url": "https://store.steampowered.com/app/5298790"
-      },
-      {
-        "label": "Join creator program",
-        "url": "https://creators.gg/programs/2032-clickcrafter"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/4734720"
-      },
-      {
-        "label": "Bluesky",
-        "url": "https://bsky.app/profile/onewinter.net"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/clickcrafter"
-      }
-    ],
     "summary": {
       "en": "A crafting-focused incremental game on a mysterious island. Gather resources, restore forgotten landmarks and build production systems while uncovering the island’s history.",
       "es": "Un juego incremental de fabricación en una isla misteriosa. Reuní recursos, restaurá construcciones olvidadas y desarrollá sistemas de producción mientras descubrís su historia."
@@ -2229,6 +1466,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: Q1 2027",
       "es": "Previsto: Primer trimestre de 2027"
+    },
+    "steamUrl": "https://store.steampowered.com/app/4734720",
+    "websiteUrl": "https://onewinter.net/our-games/click-crafter/",
+    "trailer": {
+      "youtubeId": "BcJNsmtbMYs"
     }
   },
   {
@@ -2241,28 +1483,6 @@ const playtests = [
     "genres": [
       "Action",
       "Indie"
-    ],
-    "tags": [
-      "FPS",
-      "Boomer Shooter",
-      "Fast-Paced",
-      "Horror",
-      "First-Person",
-      "Bullet Time",
-      "Perma Death",
-      "Gore",
-      "Roguelite",
-      "Swordplay",
-      "Shooter",
-      "Action",
-      "Zombies",
-      "Destruction",
-      "Alternate History",
-      "Linear",
-      "Singleplayer",
-      "Violent",
-      "Dark",
-      "3D"
     ],
     "platforms": [
       "Windows"
@@ -2649,61 +1869,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=0DiHfAL8PIk",
-        "title": "DEEPWARD trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=5DPEHgaAjFQ",
-        "title": "DEEPWARD trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4709270",
-        "title": "DEEPWARD - Gameplay Announce Trailer",
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://assets-game.firstlook.gg/2168/28b4f1e9-5c01-44ce-ad69-28a4b584848c.jpg",
-    "links": [
-      {
-        "label": "Steam · 5140530",
-        "url": "https://store.steampowered.com/app/5140530"
-      },
-      {
-        "label": "Join creator program",
-        "url": "https://creators.gg/programs/2168-deepward"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/4709270"
-      },
-      {
-        "label": "GOG",
-        "url": "https://www.gog.com/en/game/deepward"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/ydB8TCEzcb"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/EchofallGames"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://echofallgames.com/deepward"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/deepward"
-      }
-    ],
     "summary": {
       "en": "A horror FPS roguelite set in the 1920s. Switch between a three-hero squad while exploring a cursed estate where permanent death raises the stakes.",
       "es": "Un FPS roguelite de terror ambientado en los años veinte. Alterná entre tres héroes mientras explorás una propiedad maldita donde la muerte permanente aumenta el riesgo."
@@ -2715,6 +1881,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: Q1 2027",
       "es": "Previsto: Primer trimestre de 2027"
+    },
+    "steamUrl": "https://store.steampowered.com/app/4709270",
+    "websiteUrl": "https://echofallgames.com/deepward",
+    "trailer": {
+      "youtubeId": "0DiHfAL8PIk"
     }
   },
   {
@@ -2729,28 +1900,6 @@ const playtests = [
       "Adventure",
       "Indie"
     ],
-    "tags": [
-      "Horror",
-      "Online Co-Op",
-      "Co-op",
-      "Stealth",
-      "Robots",
-      "Team-Based",
-      "Procedural Generation",
-      "Jump Scare",
-      "Atmospheric",
-      "PvE",
-      "Survival Horror",
-      "Exploration",
-      "First-Person",
-      "Adventure",
-      "Action-Adventure",
-      "3D",
-      "Indie",
-      "Dark",
-      "Funny",
-      "Multiplayer"
-    ],
     "platforms": [
       "Windows",
       "macOS"
@@ -2758,27 +1907,17 @@ const playtests = [
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "Co-op",
         "Online Co-op",
         "Steam Achievements",
         "Camera Comfort",
-        "Custom Volume Controls",
-        "Stereo Sound",
-        "Surround Sound",
-        "Family Sharing"
+        "Surround Sound"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "Cooperativo",
         "Cooperativo en línea",
         "Logros de Steam",
         "Ajustes de comodidad de cámara",
-        "Controles de volumen independientes",
-        "Sonido estéreo",
-        "Sonido envolvente",
-        "Préstamo familiar"
+        "Sonido envolvente"
       ]
     },
     "images": [
@@ -2867,111 +2006,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=pZlsVK5npaQ",
-        "title": "Expendabots trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=zfgJXDU3GL0",
-        "title": "Expendabots trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=sReNvB7EBMQ",
-        "title": "Expendabots trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=f7w9mOoABGU",
-        "title": "Expendabots trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3809820",
-        "title": "Demo Trailer / Announcement Trailer",
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809820/extras/bd6872aa358870c732887ec7b29c9299.webm?t=1793109095",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809820/extras/153ec0f5f105d29cb63f2e78e410d042.webm?t=1793109095",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809820/extras/3f6fe69ed4eb0365898747f7fb66c56d.webm?t=1793109095",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809820/extras/9d8d7afa33091e7352276843f5a3e864.webm?t=1793109095",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3809820/15fd543576224983574fbfb7303bbcc725a44956/capsule_616x353.jpg?t=1793109095",
-    "links": [
-      {
-        "label": "Steam · 5269730",
-        "url": "https://store.steampowered.com/app/5269730"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/3809820"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/expendabots"
-      },
-      {
-        "label": "Twitch",
-        "url": "https://www.twitch.tv/directory/category/expendabots"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/@Expendabots"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/expendabots"
-      },
-      {
-        "label": "Facebook",
-        "url": "https://www.facebook.com/expendabots"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/expendabotsgame"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://expendabots.com/"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/expendabots"
-      }
-    ],
     "summary": {
       "en": "A cooperative horror extraction game for up to four players. Vulnerable robots search changing islands and dungeons for technology, relying on stealth and teamwork to escape.",
       "es": "Un juego cooperativo de terror y extracción para hasta cuatro personas. Robots vulnerables buscan tecnología entre islas y mazmorras cambiantes, usando sigilo y coordinación para escapar."
@@ -2983,6 +2018,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: 2027",
       "es": "Previsto: 2027"
+    },
+    "steamUrl": "https://store.steampowered.com/app/3809820",
+    "websiteUrl": "https://expendabots.com/",
+    "trailer": {
+      "youtubeId": "zfgJXDU3GL0"
     }
   },
   {
@@ -2999,28 +2039,6 @@ const playtests = [
       "Simulation",
       "Early Access"
     ],
-    "tags": [
-      "Cozy",
-      "Online Co-Op",
-      "Life Sim",
-      "RPG",
-      "Base Building",
-      "Romance",
-      "Crafting",
-      "Decorating",
-      "Action RPG",
-      "Multiplayer",
-      "Procedural Generation",
-      "Farming Sim",
-      "Colorful",
-      "Family Friendly",
-      "Sandbox",
-      "Lore-Rich",
-      "PvE",
-      "Simulation",
-      "2.5D",
-      "Stylized"
-    ],
     "platforms": [
       "Windows",
       "macOS"
@@ -3028,25 +2046,17 @@ const playtests = [
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "Co-op",
         "Online Co-op",
         "Cross-Platform Multiplayer",
-        "Full controller support",
         "Adjustable Difficulty",
-        "Save Anytime",
-        "Family Sharing"
+        "Save Anytime"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "Cooperativo",
         "Cooperativo en línea",
         "Multijugador entre plataformas",
-        "Compatibilidad completa con mandos",
         "Dificultad ajustable",
-        "Guardado en cualquier momento",
-        "Préstamo familiar"
+        "Guardado en cualquier momento"
       ]
     },
     "images": [
@@ -3163,73 +2173,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=40Gz1XjpRQE",
-        "title": "Farhaven trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=fHli9QDXNMY",
-        "title": "Farhaven trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4922250",
-        "title": "Farhaven Game Announcement Trailer",
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://assets-game.firstlook.gg/274/954f0b7d-b030-4745-ace1-adda4cb91439.png",
-    "links": [
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/4922250"
-      },
-      {
-        "label": "Steam · 5243660",
-        "url": "https://store.steampowered.com/app/5243660"
-      },
-      {
-        "label": "Join creator program",
-        "url": "https://creators.gg/programs/274-farhaven"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/BYwmDvW49S"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/@DragonSnacksGames"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/dragonsnacksgames"
-      },
-      {
-        "label": "Facebook",
-        "url": "https://www.facebook.com/profile.php?id=61567476231300"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/DragonSnacksGms"
-      },
-      {
-        "label": "Bluesky",
-        "url": "https://bsky.app/profile/dragonsnacksgames.bsky.social"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://dragonsnacksgames.com/"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/farhaven"
-      }
-    ],
     "summary": {
       "en": "A cooperative sandbox RPG where up to sixteen friends share a magical town. Exploration, building, cooking and relationships contribute to the group’s progress.",
       "es": "Un RPG sandbox cooperativo donde hasta dieciséis amigos comparten una ciudad mágica. Explorar, construir, cocinar y relacionarse contribuye al progreso de todo el grupo."
@@ -3241,6 +2185,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: To be announced",
       "es": "Previsto: Por anunciar"
+    },
+    "steamUrl": "https://store.steampowered.com/app/4922250",
+    "websiteUrl": "https://dragonsnacksgames.com/",
+    "trailer": {
+      "youtubeId": "40Gz1XjpRQE"
     }
   },
   {
@@ -3251,13 +2200,10 @@ const playtests = [
     "sourceUrl": "https://player.gg/explore/games/fictions",
     "verifiedAt": "2026-12-13",
     "genres": [],
-    "tags": [],
     "platforms": [],
     "features": [],
     "images": [],
-    "videos": [],
     "imageUrl": "https://assets-game.firstlook.gg/80/33b18cfe-5aad-46ad-bcfa-60cecfa72eb3.jpg",
-    "links": [],
     "summary": {
       "en": "A playtesting community run by Fictions. Members can be invited to preview forthcoming projects and provide feedback to the teams developing them.",
       "es": "Una comunidad de playtesting organizada por Fictions. Sus integrantes pueden recibir invitaciones para probar proyectos futuros y aportar comentarios a los equipos de desarrollo."
@@ -3280,30 +2226,7 @@ const playtests = [
       "Adventure",
       "Casual",
       "Indie",
-      "Strategy",
-      "Early Access"
-    ],
-    "tags": [
-      "Third-Person Shooter",
-      "Action",
-      "Online Co-Op",
-      "Deckbuilding",
-      "Singleplayer",
-      "Multiplayer",
-      "Roguelite",
-      "Third Person",
-      "Shooter",
-      "Stylized",
-      "Space",
-      "Cyberpunk",
-      "Bullet Hell",
-      "PvE",
-      "Casual",
-      "Card Game",
-      "Character Customization",
-      "Capitalism",
-      "Pirates",
-      "Comedy"
+      "Strategy"
     ],
     "platforms": [
       "Windows"
@@ -3311,29 +2234,17 @@ const playtests = [
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "Co-op",
         "Online Co-op",
         "Steam Achievements",
         "Full controller support",
-        "In-App Purchases",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Steam Input API Support",
-        "Family Sharing"
+        "In-App Purchases"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "Cooperativo",
         "Cooperativo en línea",
         "Logros de Steam",
         "Compatibilidad completa con mandos",
-        "Compras dentro del juego",
-        "Compatibilidad con DualShock",
-        "Compatibilidad con DualSense",
-        "Compatibilidad con Steam Input",
-        "Préstamo familiar"
+        "Compras dentro del juego"
       ]
     },
     "images": [
@@ -3520,97 +2431,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=fAtsCGbNaUw",
-        "title": "Gang of Frogs trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=Xu2ZpeWNang",
-        "title": "Gang of Frogs trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3081510",
-        "title": "GoF Announcement Trailer / Gang Of Frogs Trailer",
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3081510/extras/3772d07c61cd427eff75b7e3293ac05a.webm?t=1796741104",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3081510/extras/1db93ec0ec681b23ef7ca5bbf740e1c7.webm?t=1796741104",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3081510/extras/94288b374c0ed1af849309c3ada321ec.webm?t=1796741104",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3081510/extras/cec61d410ea71babf89f033168befb50.webm?t=1796741104",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3081510/2936350217a89eb5742ac040d21493c71586c95f/capsule_616x353.jpg?t=1796741104",
-    "links": [
-      {
-        "label": "Join our Discord",
-        "url": "https://discord.gg/gangoffrogs"
-      },
-      {
-        "label": "Join creator program",
-        "url": "https://creators.gg/programs/507-gang-of-frogs"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/3081510"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/NnUJHXynNr"
-      },
-      {
-        "label": "Twitch",
-        "url": "https://www.twitch.tv/directory/category/gang-of-frogs"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/playgangoffrogs"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/gang_of_frogs"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://megabit-publishing.com/games/gang-of-frogs"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/gang-of-frogs"
-      }
-    ],
     "summary": {
       "en": "A third-person cooperative looter shooter about outlaw frogs in space. Launch raids, collect equipment and coordinate special abilities against swarms of hostile creatures.",
       "es": "Un looter shooter cooperativo en tercera persona sobre ranas forajidas en el espacio. Realizá incursiones, reuní equipo y combiná habilidades frente a criaturas hostiles."
@@ -3622,6 +2443,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: 2027",
       "es": "Previsto: 2027"
+    },
+    "steamUrl": "https://store.steampowered.com/app/3081510",
+    "websiteUrl": "https://megabit-publishing.com/games/gang-of-frogs",
+    "trailer": {
+      "youtubeId": "Xu2ZpeWNang"
     }
   },
   {
@@ -3636,28 +2462,6 @@ const playtests = [
       "RPG",
       "Free To Play"
     ],
-    "tags": [
-      "Action RPG",
-      "Isometric",
-      "Hack and Slash",
-      "Multiplayer",
-      "Post-apocalyptic",
-      "PvP",
-      "Extraction Shooter",
-      "Dark Fantasy",
-      "Loot",
-      "Free to Play",
-      "PvE",
-      "Trading",
-      "Action",
-      "Mythology",
-      "RPG",
-      "Fantasy",
-      "Historical",
-      "Combat",
-      "Dark",
-      "Gore"
-    ],
     "platforms": [
       "Windows"
     ],
@@ -3665,18 +2469,14 @@ const playtests = [
       "en": [
         "Single-player",
         "Multi-player",
-        "PvP",
         "Online PvP",
-        "Co-op",
         "Online Co-op",
         "Family Sharing"
       ],
       "es": [
         "Un jugador",
         "Multijugador",
-        "PvP",
         "PvP en línea",
-        "Cooperativo",
         "Cooperativo en línea",
         "Préstamo familiar"
       ]
@@ -3886,132 +2686,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=fMtJVEew8UA",
-        "title": "Gods, Death & Reapers trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=laLs8orag_E",
-        "title": "Gods, Death & Reapers trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=lSTRdDLKPmo",
-        "title": "Gods, Death & Reapers trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=ez2rQrk7-Gg",
-        "title": "Gods, Death & Reapers trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=CmBCAFiq9Wk",
-        "title": "Gods, Death & Reapers trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3086590",
-        "title": "Closed Alpha 6 Trailer / Gods, Death & Reapers - Reveal Trailer / Gods, Death & Reapers - PC Gaming Show Trailer / Helheim: Reveal Trailer / What is Gods, Death & Reapers?",
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086590/extras/f2964e96013a89c9f8b16ea20be0a9d0.webm?t=1790343810",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086590/extras/dd64ad5368986feebcf301bc30d362aa.webm?t=1790343810",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086590/extras/411c87babed7b42282858ff845789a57.webm?t=1790343810",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086590/extras/6abebc9bcee1a973af70cdad49fb0b9c.webm?t=1790343810",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086590/extras/abaca4c362461c0207d63206f8c8498e.webm?t=1790343810",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3086590/extras/c0b1e457b8e27d6263400bb9ed7dedd4.webm?t=1790343810",
-        "title": {
-          "en": "Gameplay clip 6",
-          "es": "Clip de jugabilidad 6"
-        },
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://assets-game.firstlook.gg/66/42b5abd4-6031-4861-96df-f957b6cd3eb4.jpg",
-    "links": [
-      {
-        "label": "Join creator program",
-        "url": "https://creators.gg/programs/66-wolcenstudio"
-      },
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/3086590"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/invite/wolcenstudio"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/wolcenstudio"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/playgdr"
-      },
-      {
-        "label": "Facebook",
-        "url": "https://www.facebook.com/playgdr"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/playgdr"
-      },
-      {
-        "label": "Bluesky",
-        "url": "https://bsky.app/profile/playgdr.wolcen-studio.com"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://www.playgdr.com/"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/gods-death-and-reapers--2"
-      }
-    ],
     "summary": {
       "en": "An extraction action RPG set among ruined mythological realms. Prepare a Reaper, pursue objectives and secure loot in encounters mixing hostile creatures and other players.",
       "es": "Un RPG de acción y extracción entre reinos mitológicos en ruinas. Prepará a tu Reaper, cumplí objetivos y asegurá botín frente a criaturas y otros jugadores."
@@ -4023,6 +2698,11 @@ const playtests = [
     "releaseDate": {
       "en": "Expected: Q1 2027",
       "es": "Previsto: Primer trimestre de 2027"
+    },
+    "steamUrl": "https://store.steampowered.com/app/3086590",
+    "websiteUrl": "https://www.playgdr.com/",
+    "trailer": {
+      "youtubeId": "lSTRdDLKPmo"
     }
   },
   {
@@ -4037,54 +2717,23 @@ const playtests = [
       "Casual",
       "Indie"
     ],
-    "tags": [
-      "Action",
-      "Casual",
-      "Action-Adventure",
-      "3D",
-      "Cartoon",
-      "Cartoony",
-      "Colorful",
-      "First-Person",
-      "Indie",
-      "Stylized",
-      "Comedy",
-      "Funny",
-      "Satire",
-      "Character Customization",
-      "Physics",
-      "PvE",
-      "Co-op",
-      "Multiplayer",
-      "Online Co-Op"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Multi-player",
-        "Co-op",
         "Online Co-op",
         "Full controller support",
-        "Custom Volume Controls",
         "Playable without Timed Input",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Stereo Sound",
-        "Family Sharing"
+        "Stereo Sound"
       ],
       "es": [
         "Multijugador",
-        "Cooperativo",
         "Cooperativo en línea",
         "Compatibilidad completa con mandos",
-        "Controles de volumen independientes",
         "Jugable sin entradas cronometradas",
-        "Compatibilidad con DualShock",
-        "Compatibilidad con DualSense",
-        "Sonido estéreo",
-        "Préstamo familiar"
+        "Sonido estéreo"
       ]
     },
     "images": [
@@ -4215,38 +2864,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [],
     "imageUrl": "https://assets-game.firstlook.gg/2041/690707a4-1024-4446-84fb-a2bf2fc9872b.png",
-    "links": [
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/4112370"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/AZQHtqzVx5"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/@hijinkshigh"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/hijinkshighgame"
-      },
-      {
-        "label": "Facebook",
-        "url": "https://www.facebook.com/hijinkshigh"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/HijinksHigh"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/hijinks-high"
-      }
-    ],
     "summary": {
       "en": "An online cooperative schoolyard comedy for up to six players. Plan pranks, create chaos and avoid the staff while turning a normal day into trouble.",
       "es": "Una comedia escolar cooperativa en línea para hasta seis personas. Prepará bromas, provocá caos y evitá al personal mientras convertís un día normal en problemas."
@@ -4262,6 +2880,10 @@ const playtests = [
     "playtestPeriod": {
       "en": "December 11, 2026 – January 31, 2027",
       "es": "11 de diciembre de 2026 – 31 de enero de 2027"
+    },
+    "steamUrl": "https://store.steampowered.com/app/4112370",
+    "trailer": {
+      "youtubeId": "lL4IsR-aNb4"
     }
   },
   {
@@ -4275,28 +2897,6 @@ const playtests = [
       "Adventure",
       "Indie"
     ],
-    "tags": [
-      "Mystery",
-      "Investigation",
-      "Detective",
-      "Story Rich",
-      "Female Protagonist",
-      "Noir",
-      "Stylized",
-      "Atmospheric",
-      "Nonlinear",
-      "Puzzle",
-      "Cinematic",
-      "Emotional",
-      "Exploration",
-      "Interactive Fiction",
-      "Choices Matter",
-      "Adventure",
-      "Psychological",
-      "3D",
-      "Logic",
-      "Singleplayer"
-    ],
     "platforms": [
       "Windows"
     ],
@@ -4305,25 +2905,15 @@ const playtests = [
         "Single-player",
         "Steam Achievements",
         "Full controller support",
-        "Custom Volume Controls",
         "Adjustable Difficulty",
-        "Playable without Timed Input",
-        "DualShock Controller Support",
-        "Save Anytime",
-        "Steam Cloud",
-        "Family Sharing"
+        "Save Anytime"
       ],
       "es": [
         "Un jugador",
         "Logros de Steam",
         "Compatibilidad completa con mandos",
-        "Controles de volumen independientes",
         "Dificultad ajustable",
-        "Jugable sin entradas cronometradas",
-        "Compatibilidad con DualShock",
-        "Guardado en cualquier momento",
-        "Steam Cloud",
-        "Préstamo familiar"
+        "Guardado en cualquier momento"
       ]
     },
     "releaseDate": {
@@ -4437,148 +3027,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=-8HUNU4CrjI",
-        "title": "Hope in the City trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=4_CEBsFPjzY",
-        "title": "Hope in the City trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=UKSzGnIToq0",
-        "title": "Hope in the City trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=KSXay8ILTZk",
-        "title": "Hope in the City trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=r6FL5Z671mc",
-        "title": "Hope in the City trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=QAlVsk970oU",
-        "title": "Hope in the City trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=K3PTFj9xOFs",
-        "title": "Hope in the City trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=aeSj0-tQqxY",
-        "title": "Hope in the City trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=3dMpa5VUin4",
-        "title": "Hope in the City trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3610790",
-        "title": "Release Trailer / New Cinematic Trailer",
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3610790/extras/bb65b08f9a6c1612757e02b468e8e06d.webm?t=1796928805",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3610790/extras/34e8cc355cdf0c79a868ee10866633b2.webm?t=1796928805",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3610790/extras/f1b706be4a1afe897043a5787bc08a55.webm?t=1796928805",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3610790/extras/ebfa3c4fb54e7eed2dec6864193517b0.webm?t=1796928805",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3610790/extras/cd4d3135b08c8393c8bc4075dc554cc6.webm?t=1796928805",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3610790/282894bc560669e4fd0d800490fb8aff8893ab63/capsule_616x353.jpg?t=1796928805",
-    "links": [
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/3610790"
-      },
-      {
-        "label": "Xbox",
-        "url": "https://www.xbox.com/en-us/games/store/-/9P1S707BPW6W"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/invite/rWt4cJn"
-      },
-      {
-        "label": "Twitch",
-        "url": "https://www.twitch.tv/directory/category/hope-in-the-city"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/@loftyskygames4571"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/loftyskygames"
-      },
-      {
-        "label": "Facebook",
-        "url": "https://www.facebook.com/loftyskygames"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/LoftySkyGames"
-      },
-      {
-        "label": "Bluesky",
-        "url": "https://bsky.app/profile/loftyskygames.bsky.social"
-      },
-      {
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        },
-        "url": "https://hopeinthecitygame.com/"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/hope-in-the-city"
-      }
-    ],
     "summary": {
       "en": "A narrative investigation following teenage artist Hope Song after her parents disappear. Observe Shenyang, record visual clues and combine sketches to uncover what happened.",
       "es": "Una investigación narrativa sobre Hope Song, una joven artista cuyos padres desaparecen. Observá Shenyang, registrá pistas visuales y relacioná dibujos para descubrir qué ocurrió."
@@ -4586,6 +3035,11 @@ const playtests = [
     "about": {
       "en": "Hope’s notebook turns details from places and conversations into evidence. Combining observations produces new deductions and opens the family mystery. The public page flags serious themes and later textual or audio descriptions of violence, with a warning before that material.",
       "es": "El cuaderno de Hope convierte detalles de lugares y conversaciones en pruebas. Relacionar observaciones genera deducciones que profundizan el misterio familiar. La página advierte sobre temas serios y descripciones posteriores de violencia en texto o audio, precedidas por una advertencia."
+    },
+    "steamUrl": "https://store.steampowered.com/app/3610790",
+    "websiteUrl": "https://hopeinthecitygame.com/",
+    "trailer": {
+      "youtubeId": "-8HUNU4CrjI"
     }
   },
   {
@@ -4598,59 +3052,23 @@ const playtests = [
     "genres": [
       "Action"
     ],
-    "tags": [
-      "Third Person",
-      "PvP",
-      "MOBA",
-      "Hero Shooter",
-      "Multiplayer",
-      "Funny",
-      "Team-Based",
-      "Colorful",
-      "Arena Shooter",
-      "Family Friendly",
-      "Shooter",
-      "Competitive",
-      "Controller",
-      "Third-Person Shooter",
-      "Online Co-Op",
-      "PvE",
-      "Arcade",
-      "Co-op",
-      "Stylized",
-      "Action"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Multi-player",
-        "PvP",
         "Online PvP",
         "Steam Achievements",
         "Full controller support",
-        "Camera Comfort",
-        "Color Alternatives",
-        "Custom Volume Controls",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Stereo Sound",
-        "Family Sharing"
+        "Color Alternatives"
       ],
       "es": [
         "Multijugador",
-        "PvP",
         "PvP en línea",
         "Logros de Steam",
         "Compatibilidad completa con mandos",
-        "Ajustes de comodidad de cámara",
-        "Opciones alternativas de color",
-        "Controles de volumen independientes",
-        "Compatibilidad con DualShock",
-        "Compatibilidad con DualSense",
-        "Sonido estéreo",
-        "Préstamo familiar"
+        "Opciones alternativas de color"
       ]
     },
     "releaseDate": {
@@ -4757,130 +3175,7 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=wIaNNtoBeb4",
-        "title": "Last Flag trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=9giWh-QEThA",
-        "title": "Last Flag trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=v4YiTj82Hb8",
-        "title": "Last Flag trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=o8IXuDiGLF8",
-        "title": "Last Flag trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=VXOpwfMG6hM",
-        "title": "Last Flag trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=ZBwEOQgdMIk",
-        "title": "Last Flag trailer",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/2721340",
-        "title": "Official Launch Trailer / A Brilliantly Devised Plan - Last Flag PC Gaming Show Most Wanted Steam Demo Trailer / Last Flag | Gameplay Reveal - Gamescom 2025 / Last Flag - Announce Trailer",
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721340/extras/741f770e93e4f2a8a73e798de2ce928c.webm?t=1783701237",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721340/extras/62432a4da45c7e095bd2d9018d904ccc.webm?t=1783701237",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721340/extras/538a299bc5514be840b4d872052422ff.webm?t=1783701237",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721340/extras/9d990a10926688c2a5940342b2d1ea7e.webm?t=1783701237",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721340/extras/04ed15c5ad379c47c410ec700a8a3fb4.webm?t=1783701237",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      }
-    ],
     "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2721340/2ed8e72c3b31dfac546af86aa7d3cc3d9d8710bf/capsule_616x353.jpg?t=1783701237",
-    "links": [
-      {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/2721340"
-      },
-      {
-        "label": "Epic Games",
-        "url": "https://store.epicgames.com/en-US/p/last-flag-ec8a73"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discord.gg/lastflag"
-      },
-      {
-        "label": "Reddit",
-        "url": "https://www.reddit.com/r/LastFlag"
-      },
-      {
-        "label": "Twitch",
-        "url": "https://www.twitch.tv/directory/category/last-flag"
-      },
-      {
-        "label": "YouTube",
-        "url": "https://www.youtube.com/@PlayLastFlag"
-      },
-      {
-        "label": "Instagram",
-        "url": "https://www.instagram.com/playlastflag"
-      },
-      {
-        "label": "Facebook",
-        "url": "https://www.facebook.com/playlastflag"
-      },
-      {
-        "label": "X",
-        "url": "https://x.com/playlastflag"
-      },
-      {
-        "label": "Bluesky",
-        "url": "https://bsky.app/profile/playlastflag.bsky.social"
-      },
-      {
-        "label": "IGDB",
-        "url": "https://www.igdb.com/games/last-flag"
-      }
-    ],
     "summary": {
       "en": "A five-versus-five third-person capture-the-flag shooter presented as a gameshow. Hide your flag, coordinate contestant abilities and protect the enemy flag after bringing it home.",
       "es": "Un shooter en tercera persona de captura de bandera, cinco contra cinco, presentado como un concurso televisivo. Escondé tu bandera, combiná habilidades y defendé la captura."
@@ -4888,6 +3183,11 @@ const playtests = [
     "about": {
       "en": "Teams begin with a timed opportunity to conceal their flag. Contestants offer different weapons and abilities, with match earnings funding upgrades. Capturing the opposing flag starts a final defensive countdown, so map control and coordinated roles matter alongside aim.",
       "es": "Cada equipo dispone de tiempo inicial para ocultar su bandera. Los concursantes tienen armas y habilidades distintas, y las ganancias compran mejoras. Capturar la bandera rival inicia una cuenta regresiva defensiva: controlar el mapa y coordinar funciones importa tanto como apuntar."
+    },
+    "steamUrl": "https://store.steampowered.com/app/2721340",
+    "websiteUrl": "https://lastflag.com/",
+    "trailer": {
+      "youtubeId": "9giWh-QEThA"
     }
   },
   {
@@ -4899,28 +3199,6 @@ const playtests = [
       "RPG",
       "Strategy"
     ],
-    "tags": [
-      "RPG",
-      "Story Rich",
-      "Dating Sim",
-      "Comedy",
-      "Turn-Based Strategy",
-      "Satire",
-      "Romance",
-      "Turn-Based Tactics",
-      "Tactical RPG",
-      "Strategy",
-      "Turn-Based Combat",
-      "Fantasy",
-      "Party-Based RPG",
-      "Strategy RPG",
-      "Lore-Rich",
-      "Puzzle",
-      "Female Protagonist",
-      "Tactical",
-      "Funny",
-      "Singleplayer"
-    ],
     "platforms": [
       "Windows",
       "macOS"
@@ -4930,21 +3208,15 @@ const playtests = [
         "Single-player",
         "Steam Achievements",
         "Full controller support",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
         "Steam Input API Support",
-        "Steam Cloud",
-        "Family Sharing"
+        "Steam Cloud"
       ],
       "es": [
         "Un jugador",
         "Logros de Steam",
         "Compatibilidad completa con mando",
-        "Compatible con DualShock",
-        "Compatible con DualSense",
         "Compatible con Steam Input",
-        "Steam Cloud",
-        "Préstamo familiar"
+        "Steam Cloud"
       ]
     },
     "participationStatus": "accepted",
@@ -5053,127 +3325,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=889lxS3owms",
-        "title": "Ledgerbound · Video 1",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=RP5cndwSEKM",
-        "title": "Ledgerbound · Video 2",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=Qkz9PiEwaEs",
-        "title": "Ledgerbound · Video 3",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=-foCIhE-Wy0",
-        "title": "Ledgerbound · Video 4",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=vIWPmv57tm8",
-        "title": "Ledgerbound · Video 5",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=h2lZbYPpWWg",
-        "title": "Ledgerbound · Video 6",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=Bi880pyiBHw",
-        "title": "Ledgerbound · Video 7",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3315060/extras/ba6a26d377b2ba81489b6a660574ce67.mp4?t=1796931649",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3315060/extras/afa7171dab9781237b0d8d5d0cdd3967.mp4?t=1796931649",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3315060/extras/1b34a8de03c4d008d8bd878a1fac1691.mp4?t=1796931649",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3315060",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/4065080/",
-        "label": {
-          "en": "Play the free demo",
-          "es": "Jugar la demo gratis"
-        }
-      },
-      {
-        "url": "https://store.steampowered.com/app/3315060",
-        "label": "Steam"
-      },
-      {
-        "url": "https://www.gog.com/en/game/ledgerbound",
-        "label": "GOG"
-      },
-      {
-        "url": "https://discord.gg/jG52hRzKMX",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.twitch.tv/directory/category/ledgerbound",
-        "label": "Twitch"
-      },
-      {
-        "url": "https://www.youtube.com/@ledgerbound",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://www.instagram.com/ledgerbound",
-        "label": "Instagram"
-      },
-      {
-        "url": "https://www.facebook.com/people/Ledgerbound/61576798817638",
-        "label": "Facebook"
-      },
-      {
-        "url": "https://twitter.com/ledgerbound",
-        "label": "X"
-      },
-      {
-        "url": "https://bsky.app/profile/ledgerbound.bsky.social",
-        "label": "Bluesky"
-      },
-      {
-        "url": "https://www.ledgerbound.com/",
-        "label": {
-          "en": "Official website: ledgerbound.com",
-          "es": "Sitio oficial: ledgerbound.com"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A fantasy insurance adjuster trades office work for tactical battles, navigating corporate problems and relationships while confronting a threat to the world.",
@@ -5182,6 +3333,11 @@ const playtests = [
     "about": {
       "en": "Grid combat combines party customization, equipment and promotion paths. Away from battle, limited time must be divided between developing skills and building relationships with voiced companions. Decisions persist, making the workplace satire part of both the story and progression.",
       "es": "El combate por casillas combina grupos personalizables, equipo y ascensos. Fuera de batalla, el tiempo se reparte entre mejorar habilidades y cultivar relaciones con compañeros con voz. Las decisiones permanecen y la sátira laboral atraviesa la historia y la progresión."
+    },
+    "steamUrl": "https://store.steampowered.com/app/3315060",
+    "websiteUrl": "https://www.ledgerbound.com/",
+    "trailer": {
+      "youtubeId": "889lxS3owms"
     }
   },
   {
@@ -5195,28 +3351,6 @@ const playtests = [
       "Indie",
       "Strategy"
     ],
-    "tags": [
-      "Roguelike Deckbuilder",
-      "Strategy",
-      "Roguelike",
-      "Card Game",
-      "Deckbuilding",
-      "Card Battler",
-      "Roguelite",
-      "Singleplayer",
-      "Replay Value",
-      "2D",
-      "Casual",
-      "Procedural Generation",
-      "Turn-Based",
-      "Indie",
-      "Atmospheric",
-      "Comic Book",
-      "Post-apocalyptic",
-      "Colorful",
-      "Comedy",
-      "Stylized"
-    ],
     "platforms": [
       "Windows"
     ],
@@ -5225,25 +3359,15 @@ const playtests = [
         "Single-player",
         "Steam Achievements",
         "Full controller support",
-        "Custom Volume Controls",
         "Mouse Only Option",
-        "Playable without Timed Input",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Steam Cloud",
-        "Family Sharing"
+        "Steam Cloud"
       ],
       "es": [
         "Un jugador",
         "Logros de Steam",
         "Compatibilidad completa con mando",
-        "Volúmenes ajustables",
         "Opción de usar solo el mouse",
-        "Jugable sin pulsaciones cronometradas",
-        "Compatible con DualShock",
-        "Compatible con DualSense",
-        "Steam Cloud",
-        "Préstamo familiar"
+        "Steam Cloud"
       ]
     },
     "participationStatus": "accepted",
@@ -5324,70 +3448,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508290/extras/d5945e094c85e068d7c20e2146008386.mp4?t=1796910665",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508290/extras/f5f21ae437be7651549bddb1a32bdf52.mp4?t=1796910665",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508290/extras/7a3a9549f4a0516183f76db4a1334e60.mp4?t=1796910665",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508290/extras/19419fb926837855bec62bf8398083ae.mp4?t=1796910665",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4508290",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/4508290",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.com/invite/FfXMN6YZfn",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.youtube.com/@GreenParrotGames",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://www.instagram.com/greenparrot.games/",
-        "label": "Instagram"
-      },
-      {
-        "url": "https://bsky.app/profile/greenparrotgames.bsky.social",
-        "label": "Bluesky"
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A risk-focused deckbuilder set in a colorful post-apocalyptic Cologne, where drawing another card can strengthen an attack or ruin the entire round.",
@@ -5396,6 +3456,10 @@ const playtests = [
     "about": {
       "en": "The next draw’s failure odds are visible. Players balance damage against effort, collect supplies for their settlement and discover interacting cards, consumables and character abilities. Its comic-book presentation accompanies short runs built around calculated decisions rather than hidden randomness.",
       "es": "La probabilidad de fallar está a la vista. Hay que equilibrar daño y esfuerzo, reunir suministros para el asentamiento y combinar cartas, consumibles y habilidades. La estética de historieta acompaña partidas cortas basadas en decisiones calculadas, con información explícita sobre el azar."
+    },
+    "steamUrl": "https://store.steampowered.com/app/4508290",
+    "trailer": {
+      "youtubeId": "lBSM85oPyLI"
     }
   },
   {
@@ -5408,28 +3472,6 @@ const playtests = [
       "Massively Multiplayer",
       "RPG"
     ],
-    "tags": [
-      "Roguelite",
-      "MMORPG",
-      "Massively Multiplayer",
-      "Multiplayer",
-      "Procedural Generation",
-      "Online Co-Op",
-      "Action RPG",
-      "Action",
-      "Exploration",
-      "Sandbox",
-      "PvE",
-      "Action-Adventure",
-      "RPG",
-      "Character Customization",
-      "Crafting",
-      "Cooking",
-      "Open World",
-      "Adventure",
-      "Roguelike",
-      "Stylized"
-    ],
     "platforms": [
       "Windows",
       "macOS",
@@ -5437,28 +3479,18 @@ const playtests = [
     ],
     "features": {
       "en": [
-        "Multi-player",
         "MMO",
-        "Co-op",
         "Online Co-op",
         "Cross-Platform Multiplayer",
         "Full controller support",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Steam Input API Support",
-        "Family Sharing"
+        "Steam Input API Support"
       ],
       "es": [
-        "Multijugador",
         "MMO",
-        "Cooperativo",
         "Cooperativo en línea",
         "Multijugador entre plataformas",
         "Compatibilidad completa con mando",
-        "Compatible con DualShock",
-        "Compatible con DualSense",
-        "Compatible con Steam Input",
-        "Préstamo familiar"
+        "Compatible con Steam Input"
       ]
     },
     "participationStatus": "accepted",
@@ -5581,70 +3613,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107290/extras/c2d9880a3fa77b38e37e0ab00bb62e58.mp4?t=1793656905",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107290/extras/1c64f7baefcf5788e8ae9022af359f81.mp4?t=1793656905",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107290/extras/b5891826471fba1f94151808a898c863.mp4?t=1793656905",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3107290/extras/14c161f5a3e2d2b3a85c6df17c938ecb.mp4?t=1793656905",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3107290",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/3107290",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.gg/minimo",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.youtube.com/@LowDragLabs",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://www.instagram.com/lowdraglabs/",
-        "label": "Instagram"
-      },
-      {
-        "url": "https://x.com/lowdraglabs",
-        "label": "X"
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "Minimo compresses MMO exploration, cooperation and character growth into timed runs, with as many as 200 players contributing to the same changing world.",
@@ -5653,6 +3621,11 @@ const playtests = [
     "about": {
       "en": "Thirty-minute sessions feature procedural layouts, shared quests, bosses and votes on upgrades. Fifty classes support different activities, including combat, crafting, cooking and fishing. Players can join friends or guilds, pursue rankings and unlock cosmetic options between cooperative expeditions.",
       "es": "Las sesiones de treinta minutos ofrecen mapas procedurales, misiones compartidas, jefes y mejoras elegidas por votación. Cincuenta clases abarcan combate, fabricación, cocina y pesca. Se puede jugar con amigos o gremios, competir en clasificaciones y desbloquear opciones cosméticas."
+    },
+    "steamUrl": "https://store.steampowered.com/app/3107290",
+    "websiteUrl": "https://www.minimo.game/",
+    "trailer": {
+      "youtubeId": "Pc3KyMdQexA"
     }
   },
   {
@@ -5665,28 +3638,6 @@ const playtests = [
       "RPG",
       "Strategy"
     ],
-    "tags": [
-      "Roguelike Deckbuilder",
-      "Card Battler",
-      "Deckbuilding",
-      "Turn-Based Tactics",
-      "Choices Matter",
-      "Roguelite",
-      "Strategy",
-      "Story Rich",
-      "Mythology",
-      "Card Game",
-      "Singleplayer",
-      "2D",
-      "Indie",
-      "Tactical",
-      "Hand-drawn",
-      "Dark Humor",
-      "Replay Value",
-      "Turn-Based",
-      "RPG",
-      "Roguelike"
-    ],
     "platforms": [
       "Windows"
     ],
@@ -5695,23 +3646,15 @@ const playtests = [
         "Single-player",
         "Full controller support",
         "Camera Comfort",
-        "Custom Volume Controls",
         "Mouse Only Option",
-        "Playable without Timed Input",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Family Sharing"
+        "Playable without Timed Input"
       ],
       "es": [
         "Un jugador",
         "Compatibilidad completa con mando",
         "Opciones de comodidad de cámara",
-        "Volúmenes ajustables",
         "Opción de usar solo el mouse",
-        "Jugable sin pulsaciones cronometradas",
-        "Compatible con DualShock",
-        "Compatible con DualSense",
-        "Préstamo familiar"
+        "Jugable sin pulsaciones cronometradas"
       ]
     },
     "participationStatus": "accepted",
@@ -5897,133 +3840,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=axMsOWmd4SE",
-        "title": "Petty Ungodliness · Video 1",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=ewQ82-fefG8",
-        "title": "Petty Ungodliness · Video 2",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=8gESnEOi_k8",
-        "title": "Petty Ungodliness · Video 3",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=o3BzgpUUUxY",
-        "title": "Petty Ungodliness · Video 4",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=1ZeRSXpCQ8Q",
-        "title": "Petty Ungodliness · Video 5",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4464190/extras/3d97ab54ef56e00f71cedaf1b6975719.mp4?t=1797063219",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4464190/extras/983150e8565be22b1b7d6c5e0c39271a.mp4?t=1797063219",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4464190/extras/a530e88756784e4eafc1692a400dd454.mp4?t=1797063219",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4464190/extras/d61f0c57c6bdc78ba3044f2f944b0fd2.mp4?t=1797063219",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4464190/extras/9ff45c55125f7e2f8be7b682c8bbe13b.mp4?t=1797063219",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4464190/extras/08af03bcbb2145cef09bad8fc3deb14d.mp4?t=1797063219",
-        "title": {
-          "en": "Gameplay clip 6",
-          "es": "Clip de jugabilidad 6"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4464190",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://discord.com/invite/jtBxp6CPHC",
-        "label": "Join us on Discord!"
-      },
-      {
-        "url": "https://store.steampowered.com/app/5640640/",
-        "label": {
-          "en": "Play the free demo",
-          "es": "Jugar la demo gratis"
-        }
-      },
-      {
-        "url": "https://store.steampowered.com/app/4464190",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.com/invite/H3BZNj7nNC",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.youtube.com/@crnggames4u",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://www.instagram.com/crnggames/",
-        "label": "Instagram"
-      },
-      {
-        "url": "https://x.com/crngGames",
-        "label": "X"
-      },
-      {
-        "url": "https://bsky.app/profile/crnggames.bsky.social",
-        "label": "Bluesky"
-      },
-      {
-        "url": "https://www.crnggames.com/",
-        "label": {
-          "en": "Official website: crnggames.com",
-          "es": "Sitio oficial: crnggames.com"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "Forgotten deities become cards in a solo roguelite, where players contest three simultaneous locations and help the gods recover their lost identities.",
@@ -6032,6 +3848,11 @@ const playtests = [
     "about": {
       "en": "Each location changes the tactical rules and rewards. Defeating a deity’s shadow adds it to the deck, while conversations can alter cards and upgrades. Runs begin with a god, deck and artifact, then branch through battles, story encounters and bosses.",
       "es": "Cada lugar modifica las reglas y recompensas. Vencer a la sombra de una deidad permite incorporarla al mazo; las conversaciones también cambian cartas y mejoras. Cada partida comienza eligiendo dios, mazo y artefacto, y continúa entre combates, encuentros narrativos y jefes."
+    },
+    "steamUrl": "https://store.steampowered.com/app/4464190",
+    "websiteUrl": "https://www.crnggames.com/",
+    "trailer": {
+      "youtubeId": "1ZeRSXpCQ8Q"
     }
   },
   {
@@ -6043,23 +3864,6 @@ const playtests = [
       "Indie",
       "RPG",
       "Simulation"
-    ],
-    "tags": [
-      "Exploration",
-      "Idler",
-      "Sandbox",
-      "Simulation",
-      "Capitalism",
-      "Crafting",
-      "Driving",
-      "Economy",
-      "Management",
-      "Life Sim",
-      "3D",
-      "Indie",
-      "RPG",
-      "Modern",
-      "Singleplayer"
     ],
     "platforms": [
       "Windows"
@@ -6154,58 +3958,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=yqH4-6oZS3A",
-        "title": "Poly Plaza ULTIMATE · Video",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208170/extras/c51e3cc0b089b37be9fd1d5edd4f9ea7.mp4?t=1790910521",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208170/extras/046d152ac0b5a42742e9cea318464fa1.mp4?t=1790910521",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3208170",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/3208170",
-        "label": "Steam"
-      },
-      {
-        "url": "https://store.epicgames.com/p/poly-plaza-ultimate-26e1a2",
-        "label": "Epic Games"
-      },
-      {
-        "url": "https://discord.gg/7PtwzkPvZH",
-        "label": "Discord"
-      },
-      {
-        "url": "https://goodbuild.cc/",
-        "label": {
-          "en": "Official website: goodbuild.cc",
-          "es": "Sitio oficial: goodbuild.cc"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "An open-world business RPG built around property purchases, passive earnings and exploration, with crafting and trading helping to expand the player’s resources.",
@@ -6214,6 +3966,11 @@ const playtests = [
     "about": {
       "en": "Players collect objects around the city, sell them through shops and craft more valuable products. Profits fund further property investments and vehicles, which make exploration easier and increase carrying capacity. Its progression ties active gathering to an expanding source of passive income.",
       "es": "Se recolectan objetos en la ciudad, se venden en tiendas y se fabrican productos más valiosos. Las ganancias permiten invertir en propiedades y vehículos para recorrer el mapa y transportar más. La progresión une la recolección activa con una fuente creciente de ingresos pasivos."
+    },
+    "steamUrl": "https://store.steampowered.com/app/3208170",
+    "websiteUrl": "https://goodbuild.cc/",
+    "trailer": {
+      "youtubeId": "yqH4-6oZS3A"
     }
   },
   {
@@ -6227,28 +3984,6 @@ const playtests = [
       "Simulation",
       "Strategy"
     ],
-    "tags": [
-      "Puzzle",
-      "City Builder",
-      "Strategy",
-      "Relaxing",
-      "Board Game",
-      "Singleplayer",
-      "Resource Management",
-      "Casual",
-      "Simulation",
-      "Transportation",
-      "Procedural Generation",
-      "Indie",
-      "Roguelike",
-      "Real-Time with Pause",
-      "Minimalist",
-      "Capitalism",
-      "Building",
-      "Management",
-      "Roguelite",
-      "Economy"
-    ],
     "platforms": [
       "Windows",
       "macOS"
@@ -6257,28 +3992,16 @@ const playtests = [
       "en": [
         "Single-player",
         "Steam Achievements",
-        "Custom Volume Controls",
         "Adjustable Difficulty",
         "Mouse Only Option",
-        "Playable without Timed Input",
-        "Save Anytime",
-        "Stereo Sound",
-        "Touch Only Option",
-        "Steam Cloud",
-        "Family Sharing"
+        "Save Anytime"
       ],
       "es": [
         "Un jugador",
         "Logros de Steam",
-        "Volúmenes ajustables",
         "Dificultad ajustable",
         "Opción de usar solo el mouse",
-        "Jugable sin pulsaciones cronometradas",
-        "Guardado en cualquier momento",
-        "Sonido estéreo",
-        "Opción de usar solo controles táctiles",
-        "Steam Cloud",
-        "Préstamo familiar"
+        "Guardado en cualquier momento"
       ]
     },
     "participationStatus": "accepted",
@@ -6373,45 +4096,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://store.steampowered.com/app/3624110",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/3624110/Prophet_Margin/",
-        "label": "Wishlist on Steam!"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3624110",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.gg/gDJ6MuVdfy",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.twitch.tv/directory/category/prophet-margin",
-        "label": "Twitch"
-      },
-      {
-        "url": "https://bsky.app/profile/tametick.bsky.social",
-        "label": "Bluesky"
-      },
-      {
-        "url": "https://stellarcartography.online/",
-        "label": {
-          "en": "Official website",
-          "es": "Sitio oficial"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A relaxed logistics and city-building strategy game about connecting settlements, organizing trade routes and supplying resources while meeting the demands of pagan gods.",
@@ -6420,6 +4104,11 @@ const playtests = [
     "about": {
       "en": "Supply chains link settlements into a larger economic system. Real-time play can be paused, and a limited undo option supports experimentation with routes and automation. The design draws on tabletop strategy, combining resource management with compact planning challenges.",
       "es": "Las cadenas de suministro integran asentamientos en un sistema económico. La acción en tiempo real admite pausas y una opción limitada para deshacer cambios, útil al probar rutas y automatizaciones. El diseño toma elementos de estrategia de mesa y gestión de recursos."
+    },
+    "steamUrl": "https://store.steampowered.com/app/3624110",
+    "websiteUrl": "https://stellarcartography.online/",
+    "trailer": {
+      "youtubeId": "xlykBISYzKs"
     }
   },
   {
@@ -6432,28 +4121,6 @@ const playtests = [
       "Indie",
       "RPG",
       "Simulation"
-    ],
-    "tags": [
-      "Dwarves",
-      "Adventure",
-      "RPG",
-      "Simulation",
-      "Turn-Based Combat",
-      "Top-Down",
-      "JRPG",
-      "Story Rich",
-      "Exploration",
-      "Immersive Sim",
-      "Dark Humor",
-      "Time Management",
-      "3D",
-      "PvE",
-      "Action RPG",
-      "Colorful",
-      "Inventory Management",
-      "Stylized",
-      "Combat",
-      "Crafting"
     ],
     "platforms": [
       "Windows"
@@ -6616,87 +4283,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=NLkw99vVcPI",
-        "title": "RuneSmith · Video",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3716320/extras/37645af52dc2d4dc9aadde011cc25b6b.mp4?t=1787735051",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3716320/extras/131171184d7379d69bd8466f36bde1ef.mp4?t=1787735051",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3716320/extras/2ebea675dd810577fc1fcb563bbd566a.mp4?t=1787735051",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3716320/extras/f0fdf32860f4bfeef23ee9632ffb84a9.mp4?t=1787735051",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3716320/extras/abaf583be4e48e453b55e5e38f19165b.mp4?t=1787735051",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3716320/extras/83bb08e9b87218b51f78443216793fc7.mp4?t=1787735051",
-        "title": {
-          "en": "Gameplay clip 6",
-          "es": "Clip de jugabilidad 6"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3716320",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://discord.gg/3V8HqcpYd",
-        "label": "Join our Discord"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3716320",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.gg/terahard",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.youtube.com/@terahardorgstudios/",
-        "label": "YouTube"
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A comic fantasy RPG follows Durgrim, a dwarf pursuing an unpaid debt, through crafting, taverns and battles against a world-threatening summoner.",
@@ -6705,6 +4291,10 @@ const playtests = [
     "about": {
       "en": "Rune engraving shapes weapons, armor and magical combinations. Combat emphasizes interacting status effects that can transform or trigger further reactions. Towns, mines and dungeons offer exploration, while forge upgrades, jobs and companions support the dwarf’s stubborn pursuit of his money.",
       "es": "El grabado de runas modifica armas, armaduras y combinaciones mágicas. Los estados de combate pueden transformarse y encadenar reacciones. Pueblos, minas y mazmorras ofrecen exploración; mejoras de la forja, encargos y compañeros acompañan la obstinada búsqueda del dinero."
+    },
+    "steamUrl": "https://store.steampowered.com/app/3716320",
+    "trailer": {
+      "youtubeId": "NLkw99vVcPI"
     }
   },
   {
@@ -6717,53 +4307,23 @@ const playtests = [
       "Indie",
       "RPG"
     ],
-    "tags": [
-      "Action Roguelike",
-      "Bullet Heaven",
-      "Bullet Hell",
-      "Online Co-Op",
-      "Co-op",
-      "Action RPG",
-      "Hack and Slash",
-      "Dungeon Crawler",
-      "Roguelike",
-      "PvE",
-      "Multiplayer",
-      "RPG",
-      "Fantasy",
-      "Loot",
-      "Top-Down",
-      "Character Customization",
-      "Action",
-      "Singleplayer",
-      "Indie",
-      "Roguelite"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "Co-op",
         "Online Co-op",
         "Steam Achievements",
         "Full controller support",
-        "Steam Cloud",
-        "Steam Leaderboards",
-        "Family Sharing"
+        "Steam Leaderboards"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "Cooperativo",
         "Cooperativo en línea",
         "Logros de Steam",
         "Compatibilidad completa con mando",
-        "Steam Cloud",
-        "Clasificaciones de Steam",
-        "Préstamo familiar"
+        "Clasificaciones de Steam"
       ]
     },
     "participationStatus": "accepted",
@@ -6914,81 +4474,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228580/extras/d0199987d7d127f0940c746af1148370.mp4?t=1790869711",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228580/extras/8cf284faec907ce03c81355c1737bf35.mp4?t=1790869711",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228580/extras/dd3271085e14e94c4a755fd963df0585.mp4?t=1790869711",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228580/extras/b87b346df4eccf24bf6780cedee861d9.mp4?t=1790869711",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228580/extras/e0a6f03f53b05e6865ddfce872d9fcdd.mp4?t=1790869711",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3228580/extras/dc6d6630121167130be92a8ad11aabd0.mp4?t=1790869711",
-        "title": {
-          "en": "Gameplay clip 6",
-          "es": "Clip de jugabilidad 6"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3228580",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/3228580",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.gg/9MpKT2mmum",
-        "label": "Discord"
-      },
-      {
-        "url": "https://mailchi.mp/burst2flame/stolenrealmnewsletter",
-        "label": {
-          "en": "Official website: mailchi.mp",
-          "es": "Sitio oficial: mailchi.mp"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A cooperative horde-survival game combines automatic attacks with movement, skill combinations and artifacts, allowing solo players or groups to construct increasingly powerful builds.",
@@ -6997,6 +4482,10 @@ const playtests = [
     "about": {
       "en": "Survival depends on positioning and upgrades while enemy pressure increases. Branching routes lead to quests, shops, shrines and bosses; cooperative groups vote on their path. Skills and equipment interact, with changing events encouraging different approaches on each expedition.",
       "es": "Sobrevivir exige posicionarse y elegir mejoras mientras crece la presión enemiga. Las rutas se ramifican hacia misiones, tiendas, santuarios y jefes; los grupos votan el camino. Habilidades y equipo interactúan, y los eventos variables favorecen estrategias distintas en cada expedición."
+    },
+    "steamUrl": "https://store.steampowered.com/app/3228580",
+    "trailer": {
+      "youtubeId": "YF15JgKeWIQ"
     }
   },
   {
@@ -7008,57 +4497,23 @@ const playtests = [
       "Indie",
       "Early Access"
     ],
-    "tags": [
-      "Physics",
-      "Party",
-      "PvP",
-      "Multiplayer",
-      "First-Person",
-      "Comedy",
-      "4 Player Local",
-      "Cute",
-      "Character Customization",
-      "Colorful",
-      "Indie",
-      "Cartoony",
-      "Split Screen",
-      "Controller",
-      "Family Friendly",
-      "Local Multiplayer",
-      "Dialogue Heavy",
-      "Memes",
-      "Action",
-      "Stylized"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Multi-player",
-        "PvP",
         "Online PvP",
         "Shared/Split Screen PvP",
-        "Shared/Split Screen",
         "Cross-Platform Multiplayer",
-        "Steam Achievements",
-        "Steam Trading Cards",
-        "Steam Cloud",
-        "Remote Play Together",
-        "Family Sharing"
+        "Remote Play Together"
       ],
       "es": [
         "Multijugador",
-        "Jugador contra jugador",
         "PvP en línea",
         "PvP en pantalla compartida o dividida",
-        "Pantalla compartida o dividida",
         "Multijugador entre plataformas",
-        "Logros de Steam",
-        "Cromos de Steam",
-        "Steam Cloud",
-        "Remote Play Together",
-        "Préstamo familiar"
+        "Remote Play Together"
       ]
     },
     "participationStatus": "accepted",
@@ -7251,64 +4706,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=x3ekKMiuQ1o",
-        "title": "Task Time ⏰ · Video 1",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=8hokOOsVdyg",
-        "title": "Task Time ⏰ · Video 2",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=vy9e1SOPfjg",
-        "title": "Task Time ⏰ · Video 3",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/2182680",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/2182680",
-        "label": "Steam"
-      },
-      {
-        "url": "https://store.epicgames.com/p/task-time-c64b18",
-        "label": "Epic Games"
-      },
-      {
-        "url": "https://www.instagram.com/tasktimegame/",
-        "label": "Instagram"
-      },
-      {
-        "url": "https://www.facebook.com/profile.php?id=61552692213081",
-        "label": "Facebook"
-      },
-      {
-        "url": "https://x.com/TaskTimeGame",
-        "label": "X"
-      },
-      {
-        "url": "https://bsky.app/profile/tasktimegame.bsky.social",
-        "label": "Bluesky"
-      },
-      {
-        "url": "https://tasktimegame.com/",
-        "label": {
-          "en": "Official website: tasktimegame.com",
-          "es": "Sitio oficial: tasktimegame.com"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A physics-based multiplayer party game from developers with experience on Fall Guys and Gang Beasts, with a closed playtest for its evolving content.",
@@ -7317,6 +4714,11 @@ const playtests = [
     "about": {
       "en": "The public playtest description focuses on trying additions and changes to the Early Access release and sharing feedback. Its listed features include online competition, local split-screen play, cross-platform multiplayer, achievements and Remote Play Together support.",
       "es": "La descripción pública del playtest propone probar incorporaciones y cambios de la versión en acceso anticipado y aportar comentarios. La ficha incluye competencia en línea, pantalla dividida local, multijugador entre plataformas, logros y compatibilidad con Remote Play Together."
+    },
+    "steamUrl": "https://store.steampowered.com/app/2182680",
+    "websiteUrl": "https://tasktimegame.com/",
+    "trailer": {
+      "youtubeId": "x3ekKMiuQ1o"
     }
   },
   {
@@ -7328,77 +4730,23 @@ const playtests = [
       "Action",
       "Sports"
     ],
-    "tags": [
-      "Action",
-      "Shooter",
-      "Sports",
-      "Colorful",
-      "2D",
-      "Bullet Hell",
-      "Co-op",
-      "Cartoon",
-      "Difficult",
-      "Beat 'em up",
-      "Shoot 'Em Up",
-      "Side Scroller",
-      "Anime",
-      "Controller",
-      "Hand-drawn",
-      "Arcade",
-      "Superhero",
-      "Female Protagonist",
-      "Combat",
-      "Fast-Paced"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "Co-op",
         "Shared/Split Screen Co-op",
-        "Shared/Split Screen",
-        "Steam Achievements",
         "Full controller support",
-        "Camera Comfort",
-        "Custom Volume Controls",
         "Adjustable Difficulty",
-        "Gamepad Recommended",
-        "Keyboard Only Option",
-        "Playable without Timed Input",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Stereo Sound",
-        "Subtitle Options",
-        "Steam Cloud",
-        "Stats",
-        "Remote Play Together",
-        "Family Sharing"
+        "Remote Play Together"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "Cooperativo",
         "Cooperativo en pantalla compartida o dividida",
-        "Pantalla compartida o dividida",
-        "Logros de Steam",
         "Compatibilidad completa con mando",
-        "Opciones de comodidad de cámara",
-        "Volúmenes ajustables",
         "Dificultad ajustable",
-        "Se recomienda mando",
-        "Opción de usar solo teclado",
-        "Jugable sin pulsaciones cronometradas",
-        "Compatible con DualShock",
-        "Compatible con DualSense",
-        "Sonido estéreo",
-        "Opciones de subtítulos",
-        "Steam Cloud",
-        "Estadísticas",
-        "Remote Play Together",
-        "Préstamo familiar"
+        "Remote Play Together"
       ]
     },
     "participationStatus": "accepted",
@@ -7507,90 +4855,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=bPxuCeUJj20",
-        "title": "Tiebreakers · Video",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182850/extras/ea83b2324b084f4bb4e939ded8c39377.mp4?t=1796714995",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182850/extras/b03423805c712ce5e5144cdb8760b738.mp4?t=1796714995",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182850/extras/527695251240fc5fc0f65ee7ce9b1e6b.mp4?t=1796714995",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182850/extras/7ac793b71b3977bb2ab9d7c0982c1d2c.mp4?t=1796714995",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4182850/extras/e1c7e84640859ec77da6ff8209cffbe7.mp4?t=1796714995",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4182850",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/4182850",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.gg/hMNTGxyURJ",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.youtube.com/@TiecorpStudio?sub_confirmation=1&sub_confirmation=1",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://x.com/TiecorpStudio",
-        "label": "X"
-      },
-      {
-        "url": "https://bsky.app/profile/tiecorpstudio.bsky.social",
-        "label": "Bluesky"
-      },
-      {
-        "url": "https://www.tiecorpstudio.com/",
-        "label": {
-          "en": "Official website: tiecorpstudio.com",
-          "es": "Sitio oficial: tiecorpstudio.com"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "An anime-inspired action game turns sports equipment into weapons, combining fast movement, projectile deflection and competitive boss encounters built around scoring points.",
@@ -7599,6 +4863,11 @@ const playtests = [
     "about": {
       "en": "Li Sha faces former Tiebreakers known as the Red Cards. Rackets can return incoming shots, while varied balls provide offensive options. Boss matches require seven points and a two-point lead, linking practiced movement and timing to a story about perseverance.",
       "es": "Li Sha enfrenta a antiguos Tiebreakers llamados Red Cards. Las raquetas devuelven disparos y distintas pelotas aportan opciones ofensivas. Los duelos contra jefes requieren siete puntos y dos de ventaja, uniendo movimiento y precisión con una historia sobre perseverancia."
+    },
+    "steamUrl": "https://store.steampowered.com/app/4182850",
+    "websiteUrl": "https://www.tiecorpstudio.com/",
+    "trailer": {
+      "youtubeId": "bPxuCeUJj20"
     }
   },
   {
@@ -7609,71 +4878,23 @@ const playtests = [
     "genres": [
       "Strategy"
     ],
-    "tags": [
-      "Turn-Based Tactics",
-      "Turn-Based Strategy",
-      "Strategy",
-      "Wargame",
-      "Naval Combat",
-      "Co-op Campaign",
-      "Online Co-Op",
-      "PvP",
-      "Military",
-      "Tactical",
-      "Grid-Based Movement",
-      "Turn-Based Combat",
-      "Local Multiplayer",
-      "Split Screen",
-      "Anime",
-      "Colorful",
-      "Cartoony",
-      "Cinematic",
-      "Singleplayer",
-      "3D"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "PvP",
         "Online PvP",
-        "Shared/Split Screen PvP",
-        "Co-op",
         "Online Co-op",
         "Shared/Split Screen Co-op",
-        "Shared/Split Screen",
-        "Cross-Platform Multiplayer",
-        "Steam Achievements",
-        "Full controller support",
-        "Captions available",
-        "Custom Volume Controls",
-        "Adjustable Difficulty",
-        "Playable without Timed Input",
-        "Remote Play Together",
-        "Family Sharing"
+        "Cross-Platform Multiplayer"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "Jugador contra jugador",
         "PvP en línea",
-        "PvP en pantalla compartida o dividida",
-        "Cooperativo",
         "Cooperativo en línea",
         "Cooperativo en pantalla compartida o dividida",
-        "Pantalla compartida o dividida",
-        "Multijugador entre plataformas",
-        "Logros de Steam",
-        "Compatibilidad completa con mando",
-        "Subtítulos disponibles",
-        "Volúmenes ajustables",
-        "Dificultad ajustable",
-        "Jugable sin pulsaciones cronometradas",
-        "Remote Play Together",
-        "Préstamo familiar"
+        "Multijugador entre plataformas"
       ]
     },
     "participationStatus": "accepted",
@@ -7866,47 +5087,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=6Y7bFiHvjcQ",
-        "title": "TINY METAL 2 · Video",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/3003430",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/3003430",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.com/invite/yJhS8nq5rf",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.youtube.com/tinymetalgame/",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://www.instagram.com/tinymetalgame/#",
-        "label": "Instagram"
-      },
-      {
-        "url": "https://www.facebook.com/tinymetalgame/",
-        "label": "Facebook"
-      },
-      {
-        "url": "https://x.com/tinymetalgame",
-        "label": "X"
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "Turn-based military tactics expand across land, air and sea, with cooperative campaigns and online battles supported by commanders with distinct abilities.",
@@ -7919,6 +5099,11 @@ const playtests = [
     "playtestPeriod": {
       "en": "November 30 – December 21, 2026",
       "es": "30 de noviembre – 21 de diciembre de 2026"
+    },
+    "steamUrl": "https://store.steampowered.com/app/3003430",
+    "websiteUrl": "https://tinymetal.com/",
+    "trailer": {
+      "youtubeId": "6Y7bFiHvjcQ"
     }
   },
   {
@@ -7932,61 +5117,23 @@ const playtests = [
       "Casual",
       "Indie"
     ],
-    "tags": [
-      "Puzzle Platformer",
-      "Adventure",
-      "Co-op",
-      "Action-Adventure",
-      "Action",
-      "Fantasy",
-      "Casual",
-      "2.5D",
-      "Platformer",
-      "Puzzle",
-      "Colorful",
-      "Split Screen",
-      "Atmospheric",
-      "Singleplayer",
-      "Co-op Campaign",
-      "Family Friendly",
-      "Magic",
-      "Local Co-Op",
-      "2D Platformer",
-      "Combat"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Single-player",
-        "Multi-player",
-        "Co-op",
         "Online Co-op",
         "Shared/Split Screen Co-op",
-        "Shared/Split Screen",
         "Cross-Platform Multiplayer",
-        "Full controller support",
-        "Gamepad Recommended",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Remote Play Together",
-        "Family Sharing"
+        "Full controller support"
       ],
       "es": [
         "Un jugador",
-        "Multijugador",
-        "Cooperativo",
         "Cooperativo en línea",
         "Cooperativo en pantalla compartida o dividida",
-        "Pantalla compartida o dividida",
         "Multijugador entre plataformas",
-        "Compatibilidad completa con mando",
-        "Se recomienda mando",
-        "Compatible con DualShock",
-        "Compatible con DualSense",
-        "Remote Play Together",
-        "Préstamo familiar"
+        "Compatibilidad completa con mando"
       ]
     },
     "participationStatus": "accepted",
@@ -8137,131 +5284,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=8uYUVMo2FOo",
-        "title": "Trine 6: Together in Time · Video 1",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=RSggfDC3d8c",
-        "title": "Trine 6: Together in Time · Video 2",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932260/extras/3562349b84ffad0de39c7f50ef28ba70.mp4?t=1796919215",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932260/extras/3fd0ac1ab4d1f09e39d271bf67339df4.mp4?t=1796919215",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932260/extras/bbb1890171e07bb3e7e047f85e5b037e.mp4?t=1796919215",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932260/extras/e4f46a6ccca3493813ca8c5beb23a9c9.mp4?t=1796919215",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932260/extras/3b2ecdfaab9143b518d6c81e1f4efcb9.mp4?t=1796919215",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932260/extras/aac48fc58ca417fb598d84a4fdc7523b.mp4?t=1796919215",
-        "title": {
-          "en": "Gameplay clip 6",
-          "es": "Clip de jugabilidad 6"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932260/extras/88c54c4b11732c5975ec8003989ecac9.mp4?t=1796919215",
-        "title": {
-          "en": "Gameplay clip 7",
-          "es": "Clip de jugabilidad 7"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/2932260",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/2932260",
-        "label": "Steam"
-      },
-      {
-        "url": "https://store.playstation.com/en-us/concept/10071867",
-        "label": "PlayStation"
-      },
-      {
-        "url": "https://www.xbox.com/en-us/games/store/trine-6-together-in-time/9plfqp2956ps",
-        "label": "Xbox"
-      },
-      {
-        "url": "https://store.epicgames.com/p/trine-6-76a3cf",
-        "label": "Epic Games"
-      },
-      {
-        "url": "https://www.nintendo.com/us/store/products/trine-6-together-in-time-switch-2/",
-        "label": "Nintendo"
-      },
-      {
-        "url": "https://www.twitch.tv/directory/category/trine-6-together-in-time",
-        "label": "Twitch"
-      },
-      {
-        "url": "https://www.youtube.com/frozenbytegames",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://www.instagram.com/frozenbytegames/",
-        "label": "Instagram"
-      },
-      {
-        "url": "https://www.facebook.com/trineseries",
-        "label": "Facebook"
-      },
-      {
-        "url": "https://x.com/TrineSeries",
-        "label": "X"
-      },
-      {
-        "url": "https://trineseries.com/",
-        "label": {
-          "en": "Official website: trineseries.com",
-          "es": "Sitio oficial: trineseries.com"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A fantasy platforming adventure brings puzzles and combat to solo or four-player cooperative sessions, with five heroes offering different ways through each challenge.",
@@ -8270,6 +5292,11 @@ const playtests = [
     "about": {
       "en": "Returning characters join Moira and Adrius in a story driven by a magical mishap. Classic and Freestyle puzzle modes offer structured or more open solutions. Time-slowing, adjustable combat difficulty, local cooperation and crossplay let groups shape how they approach the adventure.",
       "es": "Los personajes conocidos se unen a Moira y Adrius tras un accidente mágico. Los modos Classic y Freestyle proponen soluciones estructuradas o más abiertas. Ralentizar el tiempo, ajustar la dificultad y usar cooperativo local o juego cruzado permite adaptar la aventura."
+    },
+    "steamUrl": "https://store.steampowered.com/app/2932260",
+    "websiteUrl": "https://trineseries.com/",
+    "trailer": {
+      "youtubeId": "8uYUVMo2FOo"
     }
   },
   {
@@ -8284,61 +5311,23 @@ const playtests = [
       "Free To Play",
       "Early Access"
     ],
-    "tags": [
-      "Free to Play",
-      "Action",
-      "Indie",
-      "Tanks",
-      "Strategy",
-      "PvP",
-      "Vehicular Combat",
-      "Early Access",
-      "Team-Based",
-      "Multiplayer",
-      "Futuristic",
-      "Tactical",
-      "Shooter",
-      "Sci-fi",
-      "Third Person",
-      "Third-Person Shooter",
-      "3D",
-      "Military",
-      "Stylized",
-      "Hero Shooter"
-    ],
     "platforms": [
       "Windows"
     ],
     "features": {
       "en": [
         "Multi-player",
-        "PvP",
         "Online PvP",
-        "Steam Trading Cards",
         "In-App Purchases",
-        "Camera Comfort",
         "Color Alternatives",
-        "Custom Volume Controls",
-        "Playable without Timed Input",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Partial Controller Support",
-        "Family Sharing"
+        "Partial Controller Support"
       ],
       "es": [
         "Multijugador",
-        "Jugador contra jugador",
         "PvP en línea",
-        "Cromos de Steam",
         "Compras dentro del juego",
-        "Opciones de comodidad de cámara",
         "Alternativas de color",
-        "Volúmenes ajustables",
-        "Jugable sin pulsaciones cronometradas",
-        "Compatible con DualShock",
-        "Compatible con DualSense",
-        "Compatibilidad parcial con mando",
-        "Préstamo familiar"
+        "Compatibilidad parcial con mando"
       ]
     },
     "participationStatus": "accepted",
@@ -8510,107 +5499,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=rNHM_75p5Q0",
-        "title": "Tyr · Video 1",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=pYSwapj8jt8",
-        "title": "Tyr · Video 2",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445260/extras/4b651aaa81e95f1473dea1bbb7dd4c49.mp4?t=1796841617",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445260/extras/be5cb021e4cd073e40d0efe3d10f709e.mp4?t=1796841617",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445260/extras/49593c7fa74586bdb81b62271facd2d3.mp4?t=1796841617",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445260/extras/d40a8e7b01fd6deaeeefdbf8a064b7ae.mp4?t=1796841617",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2445260/extras/7d8027d56b61a9899128dfe9dd2a70f7.mp4?t=1796841617",
-        "title": {
-          "en": "Gameplay clip 5",
-          "es": "Clip de jugabilidad 5"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/2445260",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/2445260/Tyr/",
-        "label": "Play Now"
-      },
-      {
-        "url": "https://store.steampowered.com/app/2445260",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.gg/tyr",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.youtube.com/@TyrTheGame",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://www.instagram.com/tyrthegame/",
-        "label": "Instagram"
-      },
-      {
-        "url": "https://www.facebook.com/profile.php?id=61577944616083",
-        "label": "Facebook"
-      },
-      {
-        "url": "https://x.com/tyrthegame",
-        "label": "X"
-      },
-      {
-        "url": "https://bsky.app/profile/tyrthegame.bsky.social",
-        "label": "Bluesky"
-      },
-      {
-        "url": "https://playtyr.com/",
-        "label": {
-          "en": "Official website: playtyr.com",
-          "es": "Sitio oficial: playtyr.com"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A team-based tank shooter favors deliberate positioning, visibility management and vehicle builds, giving each armored machine distinctive powers and upgrade paths.",
@@ -8619,6 +5507,11 @@ const playtests = [
     "about": {
       "en": "Tracked and hovering tanks use armor angles, ammunition and components to support different tactics. Noise and range affect detection, making concealment and coordinated spotting important. Individual abilities and technology trees reward careful decisions instead of constant forward movement.",
       "es": "Los tanques con orugas o flotantes combinan ángulos de blindaje, munición y componentes. El ruido y la distancia afectan la detección, por lo que importan el ocultamiento y la coordinación. Las habilidades y árboles tecnológicos recompensan decisiones cuidadosas."
+    },
+    "steamUrl": "https://store.steampowered.com/app/2445260",
+    "websiteUrl": "https://playtyr.com/",
+    "trailer": {
+      "youtubeId": "rNHM_75p5Q0"
     }
   },
   {
@@ -8630,28 +5523,6 @@ const playtests = [
       "RPG",
       "Strategy",
       "Early Access"
-    ],
-    "tags": [
-      "Roguelite",
-      "Family Friendly",
-      "Fantasy",
-      "Exploration",
-      "Strategy",
-      "RPG",
-      "RTS",
-      "4X",
-      "Roguelike",
-      "3D",
-      "Colorful",
-      "Stylized",
-      "Lore-Rich",
-      "Early Access",
-      "Magic",
-      "Medieval",
-      "Combat",
-      "PvE",
-      "Singleplayer",
-      "Animals"
     ],
     "platforms": [
       "Windows"
@@ -8737,54 +5608,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642080/extras/603722ec9ade5267a16d21401ef5b46f.mp4?t=1796879801",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642080/extras/4e867549be710f72f28f666c7ebf94cb.mp4?t=1796879801",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642080/extras/f47ecca0360a3eea2f38e1e02e40935d.mp4?t=1796879801",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642080/extras/120955eb455f0fb2b2ee0359aefa6455.mp4?t=1796879801",
-        "title": {
-          "en": "Gameplay clip 4",
-          "es": "Clip de jugabilidad 4"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4642080",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/4642080",
-        "label": "Steam"
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "Animal factions explore and conquer a changing wilderness in a real-time strategy roguelite, building settlements and growing stronger across repeated expeditions.",
@@ -8793,6 +5616,11 @@ const playtests = [
     "about": {
       "en": "Scouts uncover territory, ruins and resources before settlements and defenses secure the frontier. Different animal units face hostile forces, including the ancient Yttr. Expedition progress unlocks troops and buildings and improves costs or combat performance for future attempts.",
       "es": "Los exploradores descubren territorios, ruinas y recursos antes de levantar asentamientos y defensas. Distintas unidades animales enfrentan fuerzas hostiles, incluidos los antiguos Yttr. El progreso desbloquea tropas y edificios, y mejora costos o desempeño militar para intentos posteriores."
+    },
+    "steamUrl": "https://store.steampowered.com/app/4642080",
+    "trailer": {
+      "hls": "https://video.akamai.steamstatic.com/store_trailers/4642080/435736651/156bdfa301d2ff0a7867984c82803355bfa156f8/1795019097/hls_264_master.m3u8?t=1795026466",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257511200/268866783df34818885d815d6e192778ddedd5a7/movie_600x337.jpg?t=1795026466"
     }
   },
   {
@@ -8805,28 +5633,6 @@ const playtests = [
       "RPG",
       "Early Access"
     ],
-    "tags": [
-      "Sandbox",
-      "Voxel",
-      "Survival",
-      "Cozy",
-      "Open World",
-      "First-Person",
-      "3D",
-      "RPG",
-      "Early Access",
-      "Simulation",
-      "Indie",
-      "Nonlinear",
-      "Space",
-      "Singleplayer",
-      "Multiplayer",
-      "Action",
-      "Sci-fi",
-      "Crafting",
-      "Procedural Generation",
-      "Action RPG"
-    ],
     "platforms": [
       "Windows"
     ],
@@ -8834,7 +5640,6 @@ const playtests = [
       "en": [
         "Single-player",
         "Multi-player",
-        "Co-op",
         "Online Co-op",
         "Full controller support",
         "Family Sharing"
@@ -8842,7 +5647,6 @@ const playtests = [
       "es": [
         "Un jugador",
         "Multijugador",
-        "Cooperativo",
         "Cooperativo en línea",
         "Compatibilidad completa con mando",
         "Préstamo familiar"
@@ -8933,46 +5737,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=mLl_fQXL6fs",
-        "title": "Victor Space Program · Video",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4048540",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/4048540",
-        "label": "Steam"
-      },
-      {
-        "url": "https://store.epicgames.com/p/victor-space-program-18fb6b",
-        "label": "Epic Games"
-      },
-      {
-        "url": "https://discord.gg//vgs",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.youtube.com/@Victor-Game-Studio",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://goodbuild.cc/",
-        "label": {
-          "en": "Official website: goodbuild.cc",
-          "es": "Sitio oficial: goodbuild.cc"
-        }
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A first-person survival and crafting game places players on a generated voxel planet, where gathering resources and building a rocket provide a route home.",
@@ -8981,6 +5745,11 @@ const playtests = [
     "about": {
       "en": "Planet seeds vary terrain, wildlife, atmosphere and music. The block-based environment can be mined or reshaped into shelters and bases. Hunger, cooking and dangerous creatures accompany a crafting progression from basic tools to advanced stations and rocket components.",
       "es": "Las semillas del planeta modifican terreno, fauna, ambiente y música. El mundo de bloques admite excavación y construcción de refugios. El hambre, la cocina y las criaturas peligrosas acompañan una progresión desde herramientas básicas hasta estaciones avanzadas y componentes del cohete."
+    },
+    "steamUrl": "https://store.steampowered.com/app/4048540",
+    "websiteUrl": "https://goodbuild.cc/",
+    "trailer": {
+      "youtubeId": "mLl_fQXL6fs"
     }
   },
   {
@@ -8991,28 +5760,6 @@ const playtests = [
     "genres": [
       "Adventure",
       "Casual",
-      "Indie"
-    ],
-    "tags": [
-      "Cozy",
-      "Story Rich",
-      "Choices Matter",
-      "Cats",
-      "Pixel Graphics",
-      "Exploration",
-      "Nature",
-      "Multiple Endings",
-      "Wholesome",
-      "Relaxing",
-      "Atmospheric",
-      "Emotional",
-      "Mystery",
-      "2D",
-      "Interactive Fiction",
-      "Dialogue Heavy",
-      "Adventure",
-      "Casual",
-      "Singleplayer",
       "Indie"
     ],
     "platforms": [
@@ -9026,42 +5773,14 @@ const playtests = [
         "Steam Achievements",
         "Full controller support",
         "Adjustable Text Size",
-        "Camera Comfort",
-        "Color Alternatives",
-        "Custom Volume Controls",
-        "Gamepad Recommended",
-        "Keyboard Only Option",
-        "Playable without Timed Input",
-        "DualShock Controller Support",
-        "DualSense Controller Support",
-        "Save Anytime",
-        "Steam Input API Support",
-        "Stereo Sound",
-        "Touch Only Option",
-        "Steam Cloud",
-        "Stats",
-        "Family Sharing"
+        "Save Anytime"
       ],
       "es": [
         "Un jugador",
         "Logros de Steam",
         "Compatibilidad completa con mando",
         "Tamaño de texto ajustable",
-        "Opciones de comodidad de cámara",
-        "Alternativas de color",
-        "Volúmenes ajustables",
-        "Se recomienda mando",
-        "Opción de usar solo teclado",
-        "Jugable sin pulsaciones cronometradas",
-        "Compatible con DualShock",
-        "Compatible con DualSense",
-        "Guardado en cualquier momento",
-        "Compatible con Steam Input",
-        "Sonido estéreo",
-        "Opción de usar solo controles táctiles",
-        "Steam Cloud",
-        "Estadísticas",
-        "Préstamo familiar"
+        "Guardado en cualquier momento"
       ]
     },
     "participationStatus": "accepted",
@@ -9170,79 +5889,6 @@ const playtests = [
         }
       }
     ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=MT3tQlbt9n4",
-        "title": "Wetter · Video",
-        "kind": "youtube"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4048490/extras/3cc2653711e63b095033fe770a718a14.mp4?t=1796838447",
-        "title": {
-          "en": "Gameplay clip 1",
-          "es": "Clip de jugabilidad 1"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4048490/extras/2524d0b3d0afe23fe82647100b8cc45b.mp4?t=1796838447",
-        "title": {
-          "en": "Gameplay clip 2",
-          "es": "Clip de jugabilidad 2"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4048490/extras/a34a3252c45f5db74bc1d6ce8b4de735.mp4?t=1796838447",
-        "title": {
-          "en": "Gameplay clip 3",
-          "es": "Clip de jugabilidad 3"
-        },
-        "kind": "steam"
-      },
-      {
-        "url": "https://store.steampowered.com/app/4048490",
-        "title": {
-          "en": "Steam trailers",
-          "es": "Trailers en Steam"
-        },
-        "kind": "steam"
-      }
-    ],
-    "links": [
-      {
-        "url": "https://store.steampowered.com/app/4048490",
-        "label": "Steam"
-      },
-      {
-        "url": "https://discord.gg/JsZ732q8qM",
-        "label": "Discord"
-      },
-      {
-        "url": "https://www.reddit.com/r/NutsackGames/",
-        "label": "Reddit"
-      },
-      {
-        "url": "https://www.twitch.tv/directory/category/wetter",
-        "label": "Twitch"
-      },
-      {
-        "url": "https://www.youtube.com/@nutsackgames",
-        "label": "YouTube"
-      },
-      {
-        "url": "https://www.instagram.com/nutsack_games",
-        "label": "Instagram"
-      },
-      {
-        "url": "https://twitter.com/NutsackGames",
-        "label": "X"
-      },
-      {
-        "url": "https://bsky.app/profile/nutsackgames.bsky.social",
-        "label": "Bluesky"
-      }
-    ],
     "verifiedAt": "2026-12-13",
     "summary": {
       "en": "A rainy pixel-art adventure follows Luna through an archipelago, where conversations and recovered memories reveal her past and influence the direction of her story.",
@@ -9251,6 +5897,10 @@ const playtests = [
     "about": {
       "en": "A damaged amulet reveals a memory pearl and sends Luna searching for clues. Island exploration and encounters with familiar people gradually reconnect her history. Choosing which memories to cherish changes conversations and leads to different endings, accompanied by a low-key soundtrack.",
       "es": "Un amuleto dañado libera una perla de memoria e impulsa la búsqueda de Luna. La exploración de islas y los encuentros reconstruyen su historia. Elegir qué recuerdos conservar modifica conversaciones y conduce a finales diferentes, con una banda sonora tranquila."
+    },
+    "steamUrl": "https://store.steampowered.com/app/4048490",
+    "trailer": {
+      "youtubeId": "MT3tQlbt9n4"
     }
   }
 ]

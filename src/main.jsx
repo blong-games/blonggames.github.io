@@ -156,7 +156,7 @@ function App() {
                 <h1 ref={headingRef} tabIndex={-1}>{t.development}</h1>
               </div>
             ) : (
-              <div className="testing-view">
+              <div className="testing-view" data-paused={paused}>
                 {!view.startsWith('testing/') && <div className="view-heading">
                   <h1 ref={headingRef} tabIndex={-1}>{t.testing}</h1>
                   <p>{t.testingIntro}</p>

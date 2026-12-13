@@ -1,6 +1,6 @@
-import { useEffect, useId, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import defaultPlaytests from './data/playtests'
-import { localizeTag } from './taxonomy.js'
+import { genreNames, localizeGenre } from './taxonomy.js'
 import './portfolio.css'
 
 const labels = {
@@ -12,10 +12,13 @@ const labels = {
     viewGame: (title) => `View details for ${title}`,
     back: 'Back to testing',
     search: 'Search playtests',
-    searchPlaceholder: 'Game or studio name',
+    searchPlaceholder: 'Search by game or studio',
+    all: 'All',
+    production: 'Production type',
+    reset: 'Clear filters',
     clear: 'Clear search',
     results: (count) => `${count} ${count === 1 ? 'playtest' : 'playtests'}`,
-    noResults: 'No playtests match your search.',
+    noResults: 'No playtests match these filters.',
     empty: 'Playtest portfolio coming soon.',
     notFound: 'Playtest not found',
     notFoundDescription: 'This playtest is not available in the portfolio.',
@@ -27,7 +30,6 @@ const labels = {
     organization: 'Organization',
     platforms: 'Platforms',
     genres: 'Genres',
-    tags: 'Tags',
     features: 'Features',
     release: 'Release date',
     playtestPeriod: 'Playtest window',
@@ -35,15 +37,11 @@ const labels = {
     image: (title, index) => `${title} — image ${index + 1}`,
     showImage: (index, total) => `Show image ${index + 1} of ${total}`,
     imageUnavailable: 'Image unavailable',
-    videos: 'Videos',
-    chooseVideo: 'Choose a video',
-    video: (title) => `${title} — video`,
-    youtube: 'Watch on YouTube',
-    steamVideo: 'View on Steam',
-    openVideo: 'Open video',
+    trailer: 'Trailer',
+    playTrailer: (title) => `Play the trailer for ${title}`,
+    videoUnavailable: 'This video is unavailable. You can watch it on Steam using the official link.',
     officialLinks: 'Official links',
     website: 'Official website',
-    source: 'View on Player.gg',
   },
   es: {
     playtesting: 'Playtesting',
@@ -53,10 +51,13 @@ const labels = {
     viewGame: (title) => `Ver ficha de ${title}`,
     back: 'Volver a testing',
     search: 'Buscar playtests',
-    searchPlaceholder: 'Nombre del juego o estudio',
+    searchPlaceholder: 'Buscar por juego o estudio',
+    all: 'Todos',
+    production: 'Tipo de producción',
+    reset: 'Limpiar filtros',
     clear: 'Borrar búsqueda',
     results: (count) => `${count} ${count === 1 ? 'playtest' : 'playtests'}`,
-    noResults: 'No hay playtests que coincidan con tu búsqueda.',
+    noResults: 'No hay playtests que coincidan con estos filtros.',
     empty: 'Próximamente: portfolio de playtests.',
     notFound: 'Playtest no encontrado',
     notFoundDescription: 'Este playtest no está disponible en el portfolio.',
@@ -68,7 +69,6 @@ const labels = {
     organization: 'Organización',
     platforms: 'Plataformas',
     genres: 'Géneros',
-    tags: 'Etiquetas',
     features: 'Características',
     release: 'Fecha de lanzamiento',
     playtestPeriod: 'Fechas del playtest',
@@ -76,15 +76,11 @@ const labels = {
     image: (title, index) => `${title} — imagen ${index + 1}`,
     showImage: (index, total) => `Ver imagen ${index + 1} de ${total}`,
     imageUnavailable: 'Imagen no disponible',
-    videos: 'Videos',
-    chooseVideo: 'Elegir un video',
-    video: (title) => `${title} — video`,
-    youtube: 'Ver en YouTube',
-    steamVideo: 'Ver en Steam',
-    openVideo: 'Abrir video',
+    trailer: 'Tráiler',
+    playTrailer: (title) => `Ver el tráiler de ${title}`,
+    videoUnavailable: 'El video no está disponible. Podés verlo en Steam desde el enlace oficial.',
     officialLinks: 'Enlaces oficiales',
     website: 'Sitio oficial',
-    source: 'Ver en Player.gg',
   },
 }
 
@@ -112,21 +108,6 @@ function normalized(value) {
   return String(value ?? '').normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase()
 }
 
-function youtubeEmbed(value) {
-  const safeUrl = safeHttpsUrl(value)
-  if (!safeUrl) return null
-  const url = new URL(safeUrl)
-  const host = url.hostname.replace(/^www\./, '').replace(/^m\./, '')
-  let id
-  if (host === 'youtu.be') id = url.pathname.split('/')[1]
-  else if (host === 'youtube.com' || host === 'youtube-nocookie.com') {
-    if (url.pathname === '/watch') id = url.searchParams.get('v')
-    else if (/^\/(embed|shorts|live)\//.test(url.pathname)) id = url.pathname.split('/')[2]
-  }
-  return /^[a-zA-Z0-9_-]{11}$/.test(id ?? '')
-    ? `https://www.youtube-nocookie.com/embed/${id}?autoplay=0&rel=0`
-    : null
-}
 
 function PortfolioImage({ src, alt = '', className = '', unavailable, ...props }) {
   const [failed, setFailed] = useState(false)
@@ -148,6 +129,24 @@ function Participation({ value, text }) {
         {text.playtesting}
       </span>
       {status && <span className={`pf-status pf-status--${value}`}>{status}</span>}
+    </div>
+  )
+}
+
+function ProductionFilter({ value, onChange, text }) {
+  const options = [
+    ['', text.all, <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />],
+    ['Indie', 'Indie', <path d="M10 4c0 5 3 9 8 9-5 0-8 3-8 8 0-5-3-8-8-8 5 0 8-4 8-9Zm8-2v6m-3-3h6" />],
+    ['AAA', 'AAA', <path d="m3 6 5 5 4-7 4 7 5-5-2 11H5zM6 20h12" />],
+  ]
+  return (
+    <div className="pf-production" role="group" aria-label={text.production}>
+      {options.map(([id, label, icon]) => (
+        <button type="button" key={id} aria-pressed={value === id} onClick={() => onChange(id)}>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" fill="none" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round">{icon}</svg>
+          {label}
+        </button>
+      ))}
     </div>
   )
 }
@@ -201,57 +200,80 @@ function Gallery({ playtest, language, text }) {
   )
 }
 
-function Videos({ playtest, language, text }) {
-  const [selection, setSelection] = useState(0)
-  const videos = (playtest.videos ?? []).map((video) => ({ ...video, url: safeHttpsUrl(video.url) }))
-    .filter((video) => video.url && (video.kind === 'youtube' || video.kind === 'steam'))
-  if (!videos.length) return null
-  const selected = videos[Math.min(selection, videos.length - 1)]
-  const embed = selected.kind === 'youtube' ? youtubeEmbed(selected.url) : null
-  const isVideoFile = selected.kind === 'steam' && /\.(mp4|webm|m4v)$/i.test(new URL(selected.url).pathname)
-  const title = localized(selected.title, language) || text.video(playtest.title)
+function SteamTrailer({ trailer, title, text }) {
+  const [playing, setPlaying] = useState(false)
+  const [failed, setFailed] = useState(false)
+  const player = useRef(null)
+  const src = safeHttpsUrl(trailer.hls)
+
+  useEffect(() => {
+    if (!playing || !src) return
+    const video = player.current
+    if (video.canPlayType('application/vnd.apple.mpegurl')) {
+      video.src = src
+      return
+    }
+    let cancelled = false
+    let hls
+    import('hls.js').then(({ default: Hls }) => {
+      if (cancelled) return
+      if (!Hls.isSupported()) return setFailed(true)
+      hls = new Hls()
+      hls.on(Hls.Events.ERROR, (_, error) => {
+        if (error.fatal) {
+          hls.destroy()
+          setFailed(true)
+        }
+      })
+      hls.loadSource(src)
+      hls.attachMedia(video)
+    }).catch(() => { if (!cancelled) setFailed(true) })
+    return () => {
+      cancelled = true
+      hls?.destroy()
+    }
+  }, [playing, src])
+
+  if (!src || failed) return <p className="pf-prose">{text.videoUnavailable}</p>
+  if (!playing) return (
+    <button className="pf-poster" type="button" onClick={() => setPlaying(true)} aria-label={text.playTrailer(title)}>
+      <img src={safeHttpsUrl(trailer.poster)} alt="" loading="lazy" />
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#120b23df" /><path d="M19 14v20l16-10Z" fill="white" /></svg>
+    </button>
+  )
+  return <video ref={player} aria-label={text.playTrailer(title)} controls playsInline autoPlay onError={() => setFailed(true)} />
+}
+
+function Trailer({ playtest, text }) {
+  const { trailer, title } = playtest
+  if (!trailer) return null
+  const youtube = /^[\w-]{11}$/.test(trailer.youtubeId ?? '')
+  if (!youtube && !trailer.hls) return null
   return (
-    <section className="pf-section" aria-labelledby="pf-videos-title">
-      <h2 id="pf-videos-title">{text.videos}</h2>
-      <div className="pf-video">
-        {embed && <iframe key={embed} src={embed} title={title} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen"
-          referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />}
-        {isVideoFile && <video key={selected.url} src={selected.url} controls preload="none" playsInline aria-label={title} />}
-        <h3 className="pf-video-title">{title}</h3>
-        <a className="pf-external" href={selected.url} target="_blank" rel="noopener noreferrer">
-          {selected.kind === 'youtube' ? text.youtube : isVideoFile ? text.openVideo : text.steamVideo}<span aria-hidden="true">↗</span>
-        </a>
-      </div>
-      {videos.length > 1 && <div className="pf-video-selector" role="group" aria-label={text.chooseVideo}>
-        {videos.map((video, index) => <button key={`${video.url}-${index}`} type="button" aria-pressed={selection === index} onClick={() => setSelection(index)}>
-          <span className="pf-video-play" aria-hidden="true">▷</span>
-          <span>{localized(video.title, language) || text.video(playtest.title)}</span>
-        </button>)}
-      </div>}
+    <section className="pf-section pf-video" aria-labelledby="pf-trailer-title">
+      <h2 id="pf-trailer-title">{text.trailer}</h2>
+      {youtube ? (
+        <iframe src={`https://www.youtube-nocookie.com/embed/${trailer.youtubeId}?rel=0`}
+          title={text.playTrailer(title)} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen"
+          referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+      ) : <SteamTrailer trailer={trailer} title={title} text={text} />}
     </section>
   )
 }
 
-function OfficialLinks({ playtest, language, text }) {
-  const source = safeHttpsUrl(playtest.sourceUrl)
-  const seen = new Set(source ? [source] : [])
-  const links = (playtest.links ?? []).map((link) => ({ ...link, url: safeHttpsUrl(link.url) }))
-    .filter((link) => {
-      if (!link.url || seen.has(link.url)) return false
-      seen.add(link.url)
-      return true
-    })
-  if (!source && !links.length) return null
+function OfficialLinks({ playtest, text }) {
+  const links = [
+    ['Steam', safeHttpsUrl(playtest.steamUrl)],
+    [text.website, safeHttpsUrl(playtest.websiteUrl)],
+  ].filter(([, url]) => url)
+  if (!links.length) return null
   return (
     <section className="pf-section" aria-labelledby="pf-links-title">
       <h2 id="pf-links-title">{text.officialLinks}</h2>
       <ul className="pf-links">
-        {links.map((link) => {
-          const label = localized(link.label, language)
-          const display = /^(official\s+)?(web\s?site)$/i.test(label) ? text.website : label || new URL(link.url).hostname
-          return <li key={link.url}><a href={link.url} target="_blank" rel="noopener noreferrer">{display}<span aria-hidden="true">↗</span></a></li>
-        })}
-        {source && <li><a href={source} target="_blank" rel="noopener noreferrer">{text.source}<span aria-hidden="true">↗</span></a></li>}
+        {links.map(([label, url]) => (
+          <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label}<span aria-hidden="true">↗</span></a></li>
+        ))}
       </ul>
     </section>
   )
@@ -263,10 +285,9 @@ function PlaytestDetail({ playtest, language, text, headingRef }) {
   const about = localized(playtest.about, language)
   const releaseDate = localized(playtest.releaseDate, language)
   const playtestPeriod = localized(playtest.playtestPeriod, language)
-  const features = localized(playtest.features, language, [])
-  const genres = [...new Set((playtest.genres ?? []).map(value => localizeTag(value, language)))]
+  const features = [...new Set(localized(playtest.features, language, []))].slice(0, 5)
+  const genres = [...new Set((playtest.genres ?? []).map(value => localizeGenre(value, language)))].slice(0, 5)
   const platforms = playtest.platforms ?? []
-  const tags = [...new Set((playtest.tags ?? []).map(value => localizeTag(value, language)))]
   const hasInformation = playtest.studio || releaseDate || playtestPeriod || platforms.length || genres.length
   return (
     <article className="pf-detail" aria-labelledby="pf-detail-title">
@@ -281,7 +302,7 @@ function PlaytestDetail({ playtest, language, text, headingRef }) {
       <div className="pf-detail-columns">
         <div className="pf-detail-main">
           {about && about !== summary && <section className="pf-section" aria-labelledby="pf-about-title"><h2 id="pf-about-title">{community ? text.aboutCommunity : text.about}</h2><p className="pf-prose">{about}</p></section>}
-          <Videos playtest={playtest} language={language} text={text} />
+          <Trailer playtest={playtest} text={text} />
         </div>
         <aside className="pf-detail-sidebar">
           {hasInformation ? (
@@ -297,8 +318,7 @@ function PlaytestDetail({ playtest, language, text, headingRef }) {
             </section>
           ) : null}
           {features.length > 0 && <section className="pf-section" aria-labelledby="pf-features-title"><h2 id="pf-features-title">{text.features}</h2><ul className="pf-features">{features.map((feature) => <li key={feature}>{feature}</li>)}</ul></section>}
-          {tags.length > 0 && <section className="pf-section" aria-labelledby="pf-tags-title"><h2 id="pf-tags-title">{text.tags}</h2><ul className="pf-tags">{tags.map((tag) => <li key={tag}>{tag}</li>)}</ul></section>}
-          <OfficialLinks playtest={playtest} language={language} text={text} />
+          <OfficialLinks playtest={playtest} text={text} />
         </aside>
       </div>
     </article>
@@ -310,10 +330,11 @@ export default function PlaytestPortfolio({ playtests = defaultPlaytests, langua
   const text = labels[selectedLanguage]
   const [selectedId, setSelectedId] = useState(detailId)
   const [query, setQuery] = useState('')
+  const [production, setProduction] = useState('')
+  const [genres, setGenres] = useState([])
   const headingRef = useRef(null)
   const cardLinks = useRef(new Map())
   const previousId = useRef(selectedId)
-  const searchId = useId()
   const searchRef = useRef(null)
 
   useEffect(() => {
@@ -347,19 +368,49 @@ export default function PlaytestPortfolio({ playtests = defaultPlaytests, langua
 
   if (!playtests.length) return <div className="pf-empty"><p>{text.empty}</p></div>
   const needle = normalized(query.trim())
-  const filtered = playtests.filter((playtest) => normalized(`${playtest.title} ${playtest.studio ?? ''}`).includes(needle))
+  const filtered = playtests.filter((playtest) => {
+    const type = playtest.production ?? (playtest.genres?.includes('Indie') ? 'Indie' : null)
+    return (!production || production === type)
+      && (!genres.length || genres.some(genre => playtest.genres?.includes(genre)))
+      && normalized(`${playtest.title} ${playtest.studio ?? ''}`).includes(needle)
+  })
+
+  function reset() {
+    setQuery('')
+    setGenres([])
+    setProduction('')
+    searchRef.current?.focus({ preventScroll: true })
+  }
+
   return (
     <div className="pf-portfolio">
       <div className="pf-toolbar">
-        <div className="pf-search">
-          <label htmlFor={searchId}>{text.search}</label>
-          <div className="pf-search-field">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" strokeLinecap="round" /></svg>
-            <input ref={searchRef} id={searchId} type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder={text.searchPlaceholder} />
-            {query && <button type="button" className="pf-clear" onClick={() => { setQuery(''); searchRef.current?.focus() }} aria-label={text.clear}>×</button>}
-          </div>
+        <div className="pf-search-field">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" strokeLinecap="round" /></svg>
+          <input ref={searchRef} aria-label={text.search} type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder={text.searchPlaceholder} />
+          {query && <button type="button" className="pf-clear" onClick={() => { setQuery(''); searchRef.current?.focus() }} aria-label={text.clear}>×</button>}
         </div>
+        <ProductionFilter value={production} onChange={setProduction} text={text} />
         <p className="pf-result-count" role="status" aria-live="polite">{text.results(filtered.length)}</p>
+        <div className="pf-genres" role="group" aria-label={text.genres}>
+          {genreNames.map(genre => {
+            const active = genres.includes(genre)
+            return (
+              <button type="button" key={genre} aria-pressed={active}
+                onClick={() => setGenres(active ? genres.filter(g => g !== genre) : [...genres, genre])}>
+                {genre === 'Massively Multiplayer' ? 'MMO' : localizeGenre(genre, selectedLanguage)}
+              </button>
+            )
+          })}
+          {(query || genres.length > 0 || production) && (
+            <button type="button" className="pf-reset" onClick={reset}>
+              <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M3 8a7 7 0 1 1 1 6M3 3v5h5" />
+              </svg>
+              {text.reset}
+            </button>
+          )}
+        </div>
       </div>
       {filtered.length ? (
         <div className="pf-grid">

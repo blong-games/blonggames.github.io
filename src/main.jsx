@@ -109,7 +109,7 @@ function App() {
   useEffect(() => {
     document.documentElement.lang = language
     const selectedPlaytest = acceptedPlaytests.find(({ id }) => view === `testing/${encodeURIComponent(id)}`)
-    const viewTitle = selectedPlaytest?.title ?? (view.startsWith('testing') ? t.testing : t.games)
+    const viewTitle = selectedPlaytest?.title ?? (view.startsWith('testing') ? t.testingTitle : t.games)
     document.title = view === 'home' ? 'Blong Games' : `${viewTitle} · Blong Games`
     document.querySelector('meta[name="description"]')?.setAttribute('content', t.description)
     try { localStorage.setItem('blong-language', language) } catch { /* Storage is optional. */ }
@@ -158,8 +158,15 @@ function App() {
             ) : (
               <div className="testing-view" data-paused={paused}>
                 {!view.startsWith('testing/') && <div className="view-heading">
-                  <h1 ref={headingRef} tabIndex={-1}>{t.testing}</h1>
+                  <h1 ref={headingRef} tabIndex={-1}>{t.testingTitle}</h1>
                   <p>{t.testingIntro}</p>
+                  <p className="nda-experience">
+                    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+                      <rect x="4.5" y="10" width="15" height="11" rx="2.5" />
+                      <path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14.5v2" />
+                    </svg>
+                    {t.ndaExperience}
+                  </p>
                 </div>}
                 <PlaytestPortfolio language={language} playtests={acceptedPlaytests} />
               </div>

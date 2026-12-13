@@ -135,8 +135,10 @@ h1, h2, p { margin: 0; }
 .development-mark i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 18px #b79aff50; }
 .testing-view { margin-top: 26px; }
 .view-heading { margin-bottom: 28px; }
-.view-heading h1 { font-size: clamp(2.5rem, 6vw, 4rem); letter-spacing: -.055em; line-height: 1.1; margin-bottom: 14px; }
-.view-heading p { color: var(--muted); line-height: 1.65; }
+.view-heading h1 { font-size: clamp(2.5rem, 6vw, 4rem); letter-spacing: -.055em; line-height: 1.1; margin-bottom: 14px; text-wrap: balance; }
+.view-heading p { color: var(--muted); line-height: 1.65; text-wrap: pretty; }
+.view-heading .nda-experience { display: flex; gap: 7px; margin-top: 10px; color: #c9b2f6; font-size: .85rem; line-height: 1.5; }
+.nda-experience svg { flex: none; margin-top: calc(.75em - 8px); color: var(--accent); }
 @media (max-width: 600px) {
   .shell { width: calc(100% - 36px); }
   .header-inner { min-height: 72px; gap: 10px; }

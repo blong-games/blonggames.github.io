@@ -120,4 +120,3 @@ h1, h2, p { margin: 0; }
   .app-tile:hover { transform: none; }
   .app-tile:hover .tile-art, .app-tile:hover .tile-arrow { transform: none; }
 }
-
